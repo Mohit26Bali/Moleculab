@@ -13,7 +13,7 @@ export function addTimes(m: Molecule, r: Reagent, times: 1 | 2) {
 }
 
 /**
- * FLAG: CaC₂ + water fizzes, the gas (ethyne) burns with a bright, very
+ * Standard observations: CaC₂ + water fizzes, the gas (ethyne) burns with a bright, very
  * sooty flame (high C : H ratio); terminal alkynes give a white precipitate
  * of silver ethynide with ammoniacal AgNO₃ (in the syllabus? verify).
  */

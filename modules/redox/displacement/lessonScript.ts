@@ -30,7 +30,7 @@ export const ZN_CU = prettyEquation(displacementEquation("Zn", "Cu"));
 export const TILE_COUNTS = TILE_METALS.map((m) => ({ m, count: TILE_METALS.filter((i) => willDisplace(m, i)).length }));
 
 /**
- * Fizz in dilute HCl (bubbles 0–1). FLAG: qualitative; magnesium vigorous,
+ * Fizz in dilute HCl (bubbles 0–1). Qualitative; magnesium vigorous,
  * zinc steady, iron slow when cold, copper and silver none.
  */
 export const ACID_FIZZ: Record<string, number> = { Mg: 1, Zn: 0.45, Fe: 0.15, Cu: 0, Ag: 0 };

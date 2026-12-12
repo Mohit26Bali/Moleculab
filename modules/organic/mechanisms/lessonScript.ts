@@ -5,7 +5,7 @@ import { ASSERTION_REASON_OPTIONS, type CheckQuestion, type Option } from "@/com
 export { CARBOCATIONS, MECHANISMS, REAGENTS, mechanism };
 
 /**
- * FLAG: bench colours and rates are qualitative. Bromine water is orange;
+ * Bench colours and rates are qualitative. Bromine water is orange;
  * cyclohexene decolourises it at once; with hexane (in the dark) no reaction,
  * the bromine moving into the hexane layer. Ethanolic AgNO₃: 2-chloro-2-
  * methylpropane clouds within seconds, 1-chlorobutane only after warming
@@ -14,7 +14,7 @@ export { CARBOCATIONS, MECHANISMS, REAGENTS, mechanism };
 export const BROMINE = "#f97316";
 export const PALE_BROMINE = "#fdba74";
 
-/** Rearrangement example. FLAG: NCERT's choice of example. */
+/** Rearrangement example. NCERT 9.2.4 shows isomerisation with n-hexane; butane is the same reaction. */
 export const REACTION_TYPES: { type: string; example: string; what: string }[] = [
   { type: "substitution", example: "CH₃Br + OH⁻ → CH₃OH + Br⁻", what: "one atom or group replaces another" },
   { type: "addition", example: "CH₂=CH₂ + Br₂ → BrCH₂CH₂Br", what: "two molecules join; a multiple bond opens" },

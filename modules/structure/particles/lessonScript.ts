@@ -19,7 +19,7 @@ import {
 import { ASSERTION_REASON_OPTIONS, type CheckQuestion, type Option } from "@/components/lesson/types";
 import { sci } from "@/lib/formatScientific";
 
-/** Discharge: below about 10 mm Hg the gas glows; below about 0.01 mm Hg cathode rays light the far screen. FLAG: indicative values. */
+/** Discharge: below about 10 mm Hg the gas glows; below about 0.01 mm Hg cathode rays light the far screen. Indicative values; NCERT says only "very low pressures". */
 export const GLOW_BELOW = 10;
 export const RAYS_BELOW = 0.01;
 export const tubeState = (mmHg: number) => (mmHg < RAYS_BELOW ? "rays" : mmHg < GLOW_BELOW ? "glow" : "dark");

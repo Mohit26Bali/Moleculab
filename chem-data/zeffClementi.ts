@@ -5,8 +5,8 @@
  * labels it "calculated (Hartree–Fock)", beside Slater's rule-of-thumb values.
  *
  * Valence orbital: ns for groups 1–2 and the d-block (4s for Sc–Zn), np for
- * groups 13–18, 1s for H and He. VERIFY every value against the paper or a
- * reliable reproduction of its table (they were typed from memory).
+ * groups 13–18, 1s for H and He. Checked Dec 2026 against a reproduction of the paper's table (Wikipedia,
+ * "Effective nuclear charge", raw wikitext): all agree; Kr 4p corrected to 9.338.
  */
 export const CLEMENTI_ZEFF: Readonly<Record<string, { orbital: string; zeff: number }>> = {
   H: { orbital: "1s", zeff: 1.0 },
@@ -44,5 +44,5 @@ export const CLEMENTI_ZEFF: Readonly<Record<string, { orbital: string; zeff: num
   As: { orbital: "4p", zeff: 7.449 },
   Se: { orbital: "4p", zeff: 8.287 },
   Br: { orbital: "4p", zeff: 9.028 },
-  Kr: { orbital: "4p", zeff: 9.769 },
+  Kr: { orbital: "4p", zeff: 9.338 },
 };

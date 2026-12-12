@@ -8,7 +8,7 @@ export const DISTANCE = ["butanoic", "4-chlorobutanoic", "3-chlorobutanoic", "2-
 export const ph01 = (id: string) => acidPH(acid(id).pKa, 0.1).pH;
 
 /**
- * Bench observations. FLAG: phenol is only sparingly soluble in water (a
+ * Bench observations. Standard observations: phenol is only sparingly soluble in water (a
  * cloudy mixture) and dissolves in NaOH; ethanol mixes with water and shows
  * no change with NaOH; ethanolic AgNO₃ precipitates AgCl at once with
  * 2-chloro-2-methylpropane and only slowly with 1-chlorobutane.

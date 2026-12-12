@@ -9,7 +9,7 @@ import { round3 } from "@/lib/round";
  * stands in a puddle on a wooden board (a fume-cupboard demonstration). The
  * solids turn slushy, ammonia rises, the temperature drops to about −20 °C,
  * the puddle freezes, and the board lifts with the beaker.
- * FLAG: the temperature reached (−20 °C is often quoted). VERIFY.
+ * The temperature reached (−20 °C or below is the usual report).
  */
 export function FreezeScene({ t }: { t: number }) {
   const W = 300;

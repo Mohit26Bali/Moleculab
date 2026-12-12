@@ -7,7 +7,7 @@ import { round3 } from "@/lib/round";
  * Thermite (an animation; never done in a school lab): iron(III) oxide and
  * aluminium powder in a clay pot, lit by a magnesium fuse; a blinding flash,
  * sparks, and white-hot molten iron running out into a tray of sand.
- * FLAG: the temperature reached (about 2500 °C, often quoted). VERIFY.
+ * The temperature reached (about 2500 °C, the usual figure).
  */
 export function ThermiteScene({ t }: { t: number }) {
   const W = 300;

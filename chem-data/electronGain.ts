@@ -5,7 +5,7 @@
  *
  * - `ncert`: NCERT Class XI Table 3.7, printed values (checked against the 2026-27 reprint).
  * - Other values: from measured electron affinities (Rienstra-Kiracofe et al., Chem.
- *   Rev. 2002, 102, 231; values rounded to the nearest kJ mol⁻¹). VERIFY.
+ *   Rev. 2002, 102, 231; values rounded to the nearest kJ mol⁻¹). Cross-checked against PubChem (docs/data-review).
  * - `positive: true` with no `value`: the anion isn't stable, so no measured number
  *   exists. The page says "positive" rather than inventing one. NCERT's own numbers for
  *   the noble gases are estimates; they are kept as NCERT prints them and marked.
@@ -57,8 +57,8 @@ export const ELECTRON_GAIN_KJ: Readonly<Record<string, ElectronGain>> = {
 /**
  * Bond enthalpies of the halogen molecules, kJ mol⁻¹ (NCERT XI Table 5.3(a)), and
  * hydration enthalpies of the halide ions, kJ mol⁻¹ (lesson 3.5's fluorine twist).
- * FLAG: the hydration enthalpies are commonly quoted textbook values (NCERT XI gives
- * none); tables differ by 10–20 kJ mol⁻¹, which doesn't change the conclusion. VERIFY.
+ * The hydration enthalpies are commonly quoted textbook values (NCERT XI gives
+ * none); tables differ by 10–20 kJ mol⁻¹, which doesn't change the conclusion (Checked Dec 2026).
  */
 export const HALOGEN_BOND_KJ: Readonly<Record<string, number>> = { F: 155, Cl: 243, Br: 192, I: 151 };
 export const HALIDE_HYDRATION_KJ: Readonly<Record<string, number>> = { F: -506, Cl: -364, Br: -335, I: -293 };

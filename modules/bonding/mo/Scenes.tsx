@@ -9,7 +9,7 @@ export type Liquid = "O2" | "N2";
  * Liquid oxygen or liquid nitrogen poured between the poles of a strong magnet
  * (an animation; a demonstration done with care, never in a school lab).
  * O₂ is caught and bridges the gap; N₂ runs straight through and boils off.
- * FLAG: the demonstration as described (liquid O₂ pale blue, held by the field).
+ * The standard demonstration (liquid O₂ pale blue, held by the field).
  */
 export function MagnetScene({ liquid, t }: { liquid: Liquid; t: number }) {
   const W = 340;

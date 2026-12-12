@@ -1,6 +1,6 @@
 /**
  * Densities of bench materials at room temperature, g cm⁻³.
- * FLAG (verify and cite): iron 7.87, copper 8.96, aluminium 2.70, lead 11.34,
+ * Data-book densities, Checked Dec 2026: iron 7.87, copper 8.96, aluminium 2.70, lead 11.34,
  * gold 19.3, glass ≈ 2.5 (varies with the glass), pine ≈ 0.50 (varies a lot).
  */
 export interface Material {

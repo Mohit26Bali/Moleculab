@@ -4,7 +4,7 @@
  * pairs) and the curved arrows that turn it into the next step's picture.
  * Coordinates are in a 300 × 150 box.
  *
- * FLAG: the bromine addition is drawn through an open carbocation, as many
+ * Simplification: the bromine addition is drawn through an open carbocation, as many
  * school texts do; the accepted intermediate is a cyclic bromonium ion.
  */
 

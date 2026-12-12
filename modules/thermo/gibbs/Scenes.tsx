@@ -37,8 +37,8 @@ export function IceScene({ t }: { t: number }) {
 /**
  * A lime kiln: limestone lumps heated, a delivery tube into limewater. Above
  * the crossover (about 1110 K), CO₂ pours out and the limewater turns milky.
- * FLAG: the real decomposition temperature depends on the CO₂ pressure (about
- * 1110–1170 K quoted). VERIFY.
+ * Note: the real decomposition temperature depends on the CO₂ pressure (about
+ * 1170 K for 1 atm CO₂).
  */
 export function KilnScene({ T, crossT, t }: { T: number; crossT: number; t: number }) {
   const W = 320;

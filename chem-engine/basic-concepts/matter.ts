@@ -46,10 +46,10 @@ export interface HeatingData {
   vaporisation: number;
 }
 
-/** FLAG (verify and cite): textbook values for water at 1 atm. */
+/** Data-book values for water at 1 atm (Checked Dec 2026). */
 export const WATER_HEATING: HeatingData = { name: "Water", formula: "H2O", meltC: 0, boilC: 100, cSolid: 2.09, cLiquid: 4.18, cGas: 2.01, fusion: 334, vaporisation: 2257 };
 
-/** FLAG (verify and cite): ethanol at 1 atm; the solid's heat capacity is an approximation. */
+/** Ethanol at 1 atm (Checked Dec 2026); the solid's heat capacity is an approximation. */
 export const ETHANOL_HEATING: HeatingData = { name: "Ethanol", formula: "C2H6O", meltC: -114.1, boilC: 78.4, cSolid: 2.0, cLiquid: 2.44, cGas: 1.42, fusion: 107, vaporisation: 837 };
 
 export type HeatingPhase = "solid" | "melting" | "liquid" | "boiling" | "gas";
@@ -97,7 +97,7 @@ export function stateAtHeat(curve: HeatingSegment[], q: number): HeatingState {
 
 // ── Densities and gas volumes ──
 
-/** FLAG (verify and cite): g cm⁻³ at 1 atm. */
+/** g cm⁻³ at 1 atm (CRC; Checked Dec 2026). */
 export const DENSITY = { ice0C: 0.9167, water0C: 0.99984, water100C: 0.9584 } as const;
 
 export const ATM_PA = 101325;

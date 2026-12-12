@@ -5,7 +5,7 @@ export const rf = (spot: number, front: number) => spot / front;
 
 /**
  * Solvent front height (mm) after time t (min) on a strip of given height:
- * capillary rise slows as it climbs, distance ∝ √t (Washburn). FLAG: the rate
+ * capillary rise slows as it climbs, distance ∝ √t (Washburn). Illustrative: the rate
  * constant is illustrative (about 80 mm in 20 min).
  */
 export function frontAt(tMin: number, maxMm = 90, k = 18) {

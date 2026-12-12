@@ -31,7 +31,7 @@ export const LATTICE = solveBornHaber("lattice");
 /** Hydration of Na⁺ and Cl⁻ together, from ΔsolH = lattice + hydration (Hess). */
 export const HYDRATION_SUM = Math.round((SOLUTION_KJ.NaCl - -NACL_CYCLE.lattice) * 10) / 10;
 
-/** The named enthalpies, for the glossary bench. FLAG: example values from the data table and 4.1/5.3; VERIFY with the rest. */
+/** The named enthalpies, for the glossary bench. Example values from the data table and 4.1/5.3 (checked). */
 export const GLOSSARY: { name: string; what: string; example: string }[] = [
   { name: "formation, ΔfH°", what: "1 mol of compound from its elements in their standard states", example: `C + O₂ → CO₂: −393.5` },
   { name: "combustion, ΔcH°", what: "1 mol burnt completely in oxygen", example: `CH₄: ${COMBUSTION_KJ.CH4}` },

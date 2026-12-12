@@ -5,8 +5,8 @@
  * it, never typed in from another source.
  *
  * Source: IUPAC Commission on Isotopic Abundances and Atomic Weights,
- * "Abridged Standard Atomic Weights" (ciaaw.org). VERIFY: confirm the edition
- * year against ciaaw.org and record it here.
+ * "Abridged Standard Atomic Weights 2024" (ciaaw.org; based on Atomic Weights
+ * 2021 with Gd, Lu and Zr revised in 2024). Checked against the live table Dec 2026.
  *
  * Covers every element that has a standard atomic weight (Z 1–83 except Tc
  * and Pm, plus Th, Pa and U). Elements with no stable isotope have none: see
@@ -52,7 +52,7 @@ export const ATOMIC_MASS: Readonly<Record<string, number>> = {
   Rb: 85.468,
   Sr: 87.62,
   Y: 88.906,
-  Zr: 91.224,
+  Zr: 91.222,
   Nb: 92.906,
   Mo: 95.95,
   Ru: 101.07,
@@ -102,7 +102,7 @@ export const ATOMIC_MASS: Readonly<Record<string, number>> = {
 /**
  * Elements with no standard atomic weight: the mass number of the longest-lived
  * known isotope, written in brackets in the periodic table, e.g. Tc [98].
- * VERIFY: superheavy values (Z ≥ 104) change as new isotopes are made.
+ * Note: superheavy values (Z ≥ 104) change as new isotopes are made.
  */
 export const MASS_NUMBER_LONGEST_LIVED: Readonly<Record<string, number>> = {
   Tc: 98, Pm: 145, Po: 209, At: 210, Rn: 222, Fr: 223, Ra: 226, Ac: 227,

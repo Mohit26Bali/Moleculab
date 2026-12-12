@@ -10,7 +10,7 @@ export const H2O_G = P.h2oG;
 export const COMB = fromCombustion(SAMPLE_G, CO2_G, H2O_G);
 export const EMP = empiricalFromCombustion(COMB);
 
-/** NCERT's Dumas example. FLAG: NCERT's worked numbers. */
+/** NCERT's Dumas example. Matches NCERT Problem 8.21. */
 export const DUMAS = { sampleG: 0.3, vML: 50, tK: 300, pMm: 715, aqMm: 15 };
 export const DUMAS_R = dumasN(DUMAS.sampleG, DUMAS.vML, DUMAS.tK, DUMAS.pMm, DUMAS.aqMm);
 

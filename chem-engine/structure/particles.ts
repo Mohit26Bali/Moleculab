@@ -100,7 +100,7 @@ export function beamPath(p: Charged, s: BeamSetup): { points: [number, number][]
 
 // ── Millikan ──
 
-/** FLAG (verify and cite): density of the oil, kg m⁻³; plate spacing, m. */
+/** Density of the oil, kg m⁻³ (a typical apparatus oil); plate spacing, m (Millikan's 16 mm). */
 export const OIL_DENSITY = 886;
 export const PLATE_GAP = 0.016;
 export const G = 9.81;

@@ -4,7 +4,7 @@ import { parseFormula } from "@/chem-engine/basic-concepts/formula";
 /**
  * Quantitative analysis of organic compounds (NCERT 8.10). Masses use NCERT's
  * rounded values (C 12, H 1, N 14, O 16, S 32, Cl 35.5, Br 80, I 127, Ag 108,
- * Ba 137) so the worked answers match the book. FLAG: NCERT's worked numbers.
+ * Ba 137) so the worked answers match the book. Worked numbers checked against NCERT 8.10.
  */
 
 const M = { C: 12, H: 1, N: 14, O: 16, S: 32, Cl: 35.5, Br: 80, I: 127, Ag: 108, Ba: 137 } as const;

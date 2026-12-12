@@ -23,7 +23,7 @@ export const ROOM_C = 25;
 export const ICE_C = 0;
 
 // ── Mass and weight ──
-/** FLAG (verify): standard gravity 9.80665 m s⁻²; the Moon's surface gravity ≈ 1.62 m s⁻². */
+/** Standard gravity (exact, by definition) 9.80665 m s⁻²; the Moon's surface gravity ≈ 1.62 m s⁻². */
 export const G_EARTH = 9.80665;
 export const G_MOON = 1.62;
 export const ASTRONAUT_KG = 60;

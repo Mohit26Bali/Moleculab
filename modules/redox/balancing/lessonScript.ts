@@ -9,7 +9,7 @@ export const MN_ACID = balanceHalf("MnO4^-", "Mn^2+", "acid");
 export const MN_BASE = balanceHalf("MnO4^-", "MnO2", "base");
 
 /**
- * Bench colours (FLAG: cited observations): acidified iron(II) sulfate is
+ * Bench colours (standard observations): acidified iron(II) sulfate is
  * pale green; permanganate drops decolourise as they land, leaving the
  * pale yellow of Fe³⁺; dichromate turns iron(II) solution green (Cr³⁺).
  */

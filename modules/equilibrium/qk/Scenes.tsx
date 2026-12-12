@@ -11,7 +11,7 @@ const BROWN_FULL = 0.035;
 /**
  * A gas syringe of NO₂/N₂O₄ seen from the side, in a water bath. The brown
  * comes from NO₂ only (N₂O₄ is colourless), so its depth follows [NO₂].
- * FLAG: colour intensity ∝ [NO₂] is an approximation (absorbance, not a
+ * Illustrative: colour intensity ∝ [NO₂] is an approximation (absorbance, not a
  * colour model).
  */
 export function SyringeGas({ no2, volumeMl, T, maxMl = 100 }: { no2: number; volumeMl: number; T: number; maxMl?: number }) {

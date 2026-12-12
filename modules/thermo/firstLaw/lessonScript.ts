@@ -113,7 +113,7 @@ export const ROUNDS: Round[] = [
     watching: "Constant V, then constant p…",
     runMs: 4000,
     explanation: {
-      see: `For zinc and acid: ΔH = ${f(ZN.dH)} kJ mol⁻¹, ΔU = ${f(ZN_RUN.dU)}. NCERT's cyanamide, burnt in a bomb: ΔU = ${f(CYANAMIDE_DU)}, so ΔH = ${f(CYANAMIDE_DH)} kJ mol⁻¹.`,
+      see: `For zinc and acid: ΔH = ${f(ZN.dH)} kJ mol⁻¹, ΔU = ${f(ZN_RUN.dU)}. NCERT's cyanamide, burnt in a bomb: ΔU = ${f(CYANAMIDE_DU)}, so ΔH = ${f(CYANAMIDE_DH)} kJ mol⁻¹. (NCERT's answer key says −743.9: its printed equation writes cyanamide as a gas, which makes Δn_g = −½. Cyanamide is a solid at 298 K, as the question says, so Δn_g = +½.)`,
       particles: "At constant volume no expansion work is possible, so all the energy change shows as heat: q_V = ΔU. At constant pressure some goes into pushing back the atmosphere: q_p = ΔH.",
       symbols: "H = U + pV, so ΔH = ΔU + Δn_g RT (Δn_g = moles of gas made − used). For reactions of solids and liquids alone, ΔH ≈ ΔU.",
     },

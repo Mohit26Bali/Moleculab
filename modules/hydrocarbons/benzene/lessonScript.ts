@@ -4,7 +4,7 @@ import { ASSERTION_REASON_OPTIONS, type CheckQuestion, type Option } from "@/com
 export { RING_PRESETS, huckel, resonanceEnergy, ringPreset };
 
 /**
- * FLAG: benzene shaken with bromine water leaves the orange (the bromine
+ * Standard observations: benzene shaken with bromine water leaves the orange (the bromine
  * moves into the benzene layer); cold KMnO₄ stays purple. Benzene is
  * carcinogenic; school labs use methylbenzene for such tests.
  */

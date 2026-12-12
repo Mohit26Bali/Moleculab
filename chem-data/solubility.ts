@@ -40,20 +40,20 @@ export const salt = (formula: string): SparinglySoluble => {
 
 /**
  * The AgNO₃ test: one drop (0.05 mL) of 0.010 M AgNO₃ into 10 mL of NaCl
- * solution gives [Ag⁺] ≈ 5 × 10⁻⁵ M. FLAG: the spec's 0.1 M AgNO₃ drop would
+ * solution gives [Ag⁺] ≈ 5 × 10⁻⁵ M. Note: the spec's 0.1 M AgNO₃ drop would
  * precipitate even from 10⁻⁶ M NaCl (Q = 5 × 10⁻¹⁰ > Ksp), so the drop here
- * is 0.010 M; drop volume 0.05 mL is typical. VERIFY.
+ * is 0.010 M; drop volume 0.05 mL is typical.
  */
 export const DROP_AG = 5e-5;
 export const NACL_TUBES = [1e-6, 1e-5, 1e-2];
 
 /**
  * Saturated brine: about 6.1 mol NaCl per litre at 298 K (≈ 36 g per 100 g water).
- * FLAG: at this concentration activities are far from concentrations, so a
+ * Note: at this concentration activities are far from concentrations, so a
  * "Ksp" for NaCl is only a saturation marker for the qualitative common-ion
- * demonstration (NCERT's purification of salt). VERIFY.
+ * demonstration (NCERT 6.10, purification of salt).
  */
 export const BRINE_SAT = 6.1;
 
-/** FLAG: BaCl₂ dissolves to about 1.5 mol L⁻¹ (≈ 36 g per 100 g water at 298 K); VERIFY. */
+/** BaCl₂ dissolves to about 1.5 mol L⁻¹ (≈ 36 g per 100 g water at 298 K; Checked Dec 2026). */
 export const BACL2_SOLUBILITY = 1.5;

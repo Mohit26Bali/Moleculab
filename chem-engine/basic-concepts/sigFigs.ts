@@ -5,7 +5,7 @@
  *   (100 → 1, 100. → 3, 2.500 → 4)
  * - rounding: if the part removed is exactly 5, the preceding digit is kept
  *   if even and raised if odd (6.25 → 6.2, 6.35 → 6.4); otherwise round
- *   normally. VERIFY against the current NCERT edition.
+ *   normally. (NCERT 1.4.2, checked).
  *
  * The app's calculation policy (see the Unit 1 spec):
  * - exact numbers (counts, defined conversions) have unlimited significant figures

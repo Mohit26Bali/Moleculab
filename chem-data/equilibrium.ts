@@ -29,7 +29,7 @@ export const AB_REACTION: Reaction = {
 
 /**
  * Starting mixtures for the "what stays constant?" table (mol L⁻¹), in the
- * style of NCERT's H₂/I₂/HI table. FLAG: illustrative starting amounts; the
+ * style of NCERT's H₂/I₂/HI table. Illustrative starting amounts; the
  * equilibrium amounts are computed by the engine from Kc, not copied.
  */
 export const HI_STARTS: { H2: number; I2: number; HI: number }[] = [
@@ -41,15 +41,15 @@ export const HI_STARTS: { H2: number; I2: number; HI: number }[] = [
 
 /**
  * Antoine constants for water, log₁₀(p/mmHg) = A − B/(C + t/°C), valid 1–100 °C.
- * FLAG: A 8.07131, B 1730.63, C 233.426 (common textbook fit; gives 23.8 mmHg
- * = 3.17 kPa at 25 °C and 760 mmHg at 100 °C). VERIFY.
+ * A 8.07131, B 1730.63, C 233.426 (common textbook fit; gives 23.8 mmHg
+ * = 3.17 kPa at 25 °C and 760 mmHg at 100 °C; the standard 1–100 °C fit, Checked Dec 2026).
  */
 export const ANTOINE_WATER = { A: 8.07131, B: 1730.63, C: 233.426 };
 
 /**
  * Henry's law for CO₂ in water at 298 K: c = kH·p.
- * FLAG: kH ≈ 0.034 mol L⁻¹ atm⁻¹; a sealed soft drink holds CO₂ at roughly
- * 3–4 atm (3.5 used); air has p(CO₂) ≈ 0.0004 atm. VERIFY.
+ * kH ≈ 0.034 mol L⁻¹ atm⁻¹; a sealed soft drink holds CO₂ at roughly
+ * 3–4 atm (3.5 used); air has p(CO₂) ≈ 0.0004 atm (Checked Dec 2026).
  */
 export const KH_CO2 = 0.034;
 export const SODA_P_ATM = 3.5;

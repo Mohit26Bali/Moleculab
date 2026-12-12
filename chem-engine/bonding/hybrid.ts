@@ -42,7 +42,7 @@ export function leftoverP(h: Hybrid): number {
  * for the shape; the minimum and depth are the data):
  *  rₑ = 74 pm (bond length), Dₑ = 435.8 kJ mol⁻¹ (bond enthalpy, NCERT),
  *  ωₑ = 4401 cm⁻¹ (vibration wavenumber), which sets the width a = 2πcωₑ √(μ/2Dₑ).
- * FLAG: Dₑ here is NCERT's bond enthalpy; strictly the Morse depth is a little larger (zero-point energy).
+ * Note: Dₑ here is NCERT's bond enthalpy; strictly the Morse depth is a little larger (zero-point energy).
  */
 export const H2 = { rePm: 74, deKJ: 435.8, omegaCm: 4401 } as const;
 
@@ -57,7 +57,7 @@ export function h2Energy(rPm: number): number {
   return H2.deKJ * x * x - H2.deKJ;
 }
 
-/** Bromine water with hydrocarbons (cited observations; FLAG: verify). */
+/** Bromine water with hydrocarbons (standard observations; NCERT 9.3.5). */
 export interface BromineTest {
   name: string;
   formula: string;

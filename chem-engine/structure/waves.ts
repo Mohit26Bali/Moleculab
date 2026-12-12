@@ -25,7 +25,7 @@ export const minPositionSpread = (massKg: number, dvMs: number) => PLANCK / (4 *
 
 // ── Davisson and Germer ──
 
-/** FLAG (verify and cite): spacing of the rows of atoms on the nickel surface, Å. */
+/** Davisson–Germer's value: spacing of the rows of atoms on the nickel surface, Å. */
 export const NICKEL_ROW_SPACING_A = 2.15;
 
 /** Angle (degrees) of the first diffraction peak for electrons of wavelength λ off rows spaced d: d sin θ = λ. Null if there is none. */

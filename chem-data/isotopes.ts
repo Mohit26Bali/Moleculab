@@ -3,8 +3,8 @@
  * (u) and natural abundances (% of atoms).
  *
  * Sources: isotopic masses from the AME (Atomic Mass Evaluation);
- * abundances are IUPAC CIAAW representative values. VERIFY: confirm against
- * ciaaw.org and the NCERT table before relying on the last digit.
+ * abundances are IUPAC CIAAW representative values. Checked Dec 2026: masses and
+ * abundances match the AME/CIAAW tables.
  * Chlorine uses 75.77 / 24.23 %, the values NCERT quotes.
  */
 export interface Isotope {

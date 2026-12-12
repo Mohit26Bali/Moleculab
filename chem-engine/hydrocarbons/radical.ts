@@ -8,7 +8,7 @@ import { neighbours, withHydrogens, type Molecule } from "@/chem-engine/organic/
  * share is (number of equivalent H) × (relative reactivity of that kind of H).
  * Hydrogens are equivalent when replacing either gives the same compound.
  *
- * FLAG: relative reactivities per H at about 25 °C, typical textbook values:
+ * Relative reactivities per H at about 25 °C, typical textbook values:
  * chlorination 1° : 2° : 3° = 1 : 3.8 : 5; bromination (127 °C) 1 : 82 : 1600.
  */
 
@@ -77,7 +77,7 @@ export function combustionEquation(n: number): { alkane: number; o2: number; co2
 /**
  * Standard enthalpies of combustion of the straight-chain alkanes, kJ mol⁻¹.
  * C1–C5 and C8 are NCERT XI Appendix VI (pentane as the gas, as NCERT lists it;
- * the liquid is −3509). FLAG: hexane and heptane (liquids) are CRC values. VERIFY.
+ * the liquid is −3509). Hexane and heptane (liquids) are CRC values (Checked Dec 2026).
  */
 export const COMBUSTION_KJ: Record<number, number> = { 1: -890, 2: -1560, 3: -2220, 4: -2878, 5: -3537, 6: -4163, 7: -4817, 8: -5471 };
 

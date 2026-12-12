@@ -4,7 +4,7 @@ import { formatFormula } from "@/lib/formatFormula";
 import { ASSERTION_REASON_OPTIONS, type CheckQuestion, type Option } from "@/components/lesson/types";
 
 /**
- * FLAG: ethanol bp 78 °C, methoxymethane bp −24 °C; sodium with ethanol
+ * Ethanol bp 78 °C, methoxymethane bp −24 °C; sodium with ethanol
  * (a small piece, school-lab scale) gives hydrogen and sodium ethoxide.
  */
 export const ETHANOL = "CCO";

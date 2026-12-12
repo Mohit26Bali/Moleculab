@@ -5,7 +5,7 @@ import { molarMass } from "../basic-concepts/formula";
  * other along a tube and meet where the white salt forms. By Graham's law each
  * travels at a rate ∝ 1/√M, so the ring sits at a fraction √M_acid / (√M_NH₃ + √M_acid)
  * of the tube's length from the ammonia end. (An idealisation: real rings form a
- * little nearer the acid end still, because the gases also collide with air. FLAG.)
+ * little nearer the acid end still, because the gases also collide with air.)
  */
 export function ringFraction(base = "NH3", acid = "HCl"): number {
   const a = Math.sqrt(molarMass(base));

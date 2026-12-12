@@ -6,7 +6,7 @@ import { ELEMENTS } from "../periodic/table";
  *
  * Energy order: NCERT gives two. Up to N₂ (Z ≤ 7) 2s–2p mixing pushes σ2p above
  * π2p; from O₂ on σ2p lies below π2p. The order is chosen by the element, so
- * N₂⁺ keeps N₂'s order and O₂⁻ keeps O₂'s. FLAG: the N₂/O₂ switch as NCERT draws it.
+ * N₂⁺ keeps N₂'s order and O₂⁻ keeps O₂'s. The N₂/O₂ switch is as NCERT 4.7 draws it.
  */
 
 export type MOId = "s1s" | "s1s*" | "s2s" | "s2s*" | "s2p" | "p2p" | "p2p*" | "s2p*";

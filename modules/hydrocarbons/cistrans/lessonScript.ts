@@ -6,7 +6,7 @@ export { cisTransNames, geometricIsomers };
 export const stereo = (smiles: string) => geometricIsomers(parseSmiles(smiles));
 
 /**
- * FLAG: maleic acid (cis) mp ≈ 135 °C, about 79 g per 100 g water; fumaric
+ * Data-book values (Checked Dec 2026): maleic acid (cis) mp ≈ 135 °C, about 79 g per 100 g water; fumaric
  * acid (trans) mp ≈ 287 °C (sublimes), about 0.6 g per 100 g water. Maleic
  * acid loses water on heating (≈ 140 °C) to maleic anhydride. cis/trans-
  * but-2-ene bp 3.7 / 0.9 °C, mp −139 / −106 °C; 1,2-dichloroethene bp

@@ -5,7 +5,7 @@
 
 /** Ionic product of water. Kw = 1.0 × 10⁻¹⁴ at 298 K (NCERT). */
 export const KW_298 = 1.0e-14;
-/** FLAG: Kw at 310 K (body temperature) ≈ 2.4 × 10⁻¹⁴ (CRC-style value; VERIFY). Neutral water is then pH ≈ 6.8. */
+/** Kw at 310 K (body temperature) ≈ 2.4 × 10⁻¹⁴ (data-book value; Checked Dec 2026). Neutral water is then pH ≈ 6.8. */
 export const KW_310 = 2.4e-14;
 
 /** Ethanoic acid's Ka as NCERT's worked examples use it (Table 6.6 prints 1.74 × 10⁻⁵). */
@@ -46,9 +46,9 @@ export const solution = (id: string): Solution => {
 
 /**
  * Household liquids with universal indicator.
- * FLAG: typical pH values (lemon juice 2–3, vinegar ≈ 2.4 for 5 % ethanoic
- * acid, tap water 6.5–8.5, baking soda ≈ 8.3, soap 9–10, household ammonia
- * 11–12); real samples vary. VERIFY.
+ * Typical pH values; real samples vary (lemon juice 2–3, an NCERT Ch. 6
+ * exercise uses 2.2; vinegar 2.4–3.4, 2.9 used; tap water 6.5–8.5; baking soda ≈ 8.3;
+ * soap 9–10; household ammonia 11–12). Checked Dec 2026.
  */
 export const HOUSEHOLD: { id: string; label: string; pH: number }[] = [
   { id: "lemon", label: "lemon juice", pH: 2.2 },
@@ -61,8 +61,8 @@ export const HOUSEHOLD: { id: string; label: string; pH: number }[] = [
 
 /**
  * Universal indicator colours, interpolated between these stops.
- * FLAG: brands differ; these follow the common "rainbow" chart (red at pH 1–3,
- * orange 4, yellow 5–6, green 7, blue-green 8, blue 9–10, violet 11 and above). VERIFY.
+ * Illustrative: brands differ; these follow the common "rainbow" chart (red at pH 1–3,
+ * orange 4, yellow 5–6, green 7, blue-green 8, blue 9–10, violet 11 and above).
  */
 export const UNIVERSAL_STOPS: { pH: number; rgb: [number, number, number]; name: string }[] = [
   { pH: 1, rgb: [220, 38, 38], name: "red" },
@@ -110,8 +110,8 @@ export const WEAK_BASES: { id: string; formula: string; name: string; Kb: number
 
 /**
  * Two-colour indicators: HIn (acid colour) ⇌ H⁺ + In⁻ (base colour).
- * FLAG: methyl orange changes over pH 3.1–4.4 (red → yellow, pKIn ≈ 3.5);
- * phenolphthalein over 8.3–10.0 (colourless → pink, pKIn ≈ 9.4). VERIFY.
+ * Checked Dec 2026 (standard data-book ranges): methyl orange changes over pH 3.1–4.4 (red → yellow, pKIn ≈ 3.5);
+ * phenolphthalein over 8.3–10.0 (colourless → pink, pKIn ≈ 9.4).
  */
 export const INDICATORS = {
   methylOrange: { name: "methyl orange", pKIn: 3.5, range: [3.1, 4.4] as [number, number] },
@@ -119,7 +119,7 @@ export const INDICATORS = {
 };
 export type IndicatorId = keyof typeof INDICATORS | "universal";
 
-/** FLAG: carbonic acid Ka1 = 4.3 × 10⁻⁷, Ka2 = 4.7 × 10⁻¹¹ at 298 K (data-book values; NCERT Class XI gives none). VERIFY. */
+/** Carbonic acid Ka1 = 4.3 × 10⁻⁷, Ka2 = 4.7 × 10⁻¹¹ at 298 K (data-book values; NCERT Class XI gives none; Checked Dec 2026). */
 export const KA_CARBONIC: [number, number] = [4.3e-7, 4.7e-11];
 
 const ka = (id: string) => WEAK_ACIDS.find((a) => a.id === id)!.Ka;

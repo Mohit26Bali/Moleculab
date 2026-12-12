@@ -23,7 +23,7 @@ export const SAMPLES: Sample[] = [
   {
     id: "air",
     name: "Air",
-    // FLAG (verify): dry air by volume, N₂ 78.08 %, O₂ 20.95 %, Ar 0.93 %; the rest (CO₂ etc.) is left out.
+    // Dry air by volume, N₂ 78.08 %, O₂ 20.95 %, Ar 0.93 %; the rest (CO₂ etc.) is left out.
     components: [
       { formula: "N2", share: 78.08 },
       { formula: "O2", share: 20.95 },

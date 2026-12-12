@@ -6,7 +6,7 @@
  * halogens, through their lone pairs) direct ortho/para; electron-withdrawing
  * groups direct meta.
  *
- * FLAG: isomer percentages and relative rates for nitration are typical
+ * Isomer percentages and relative rates for nitration are typical
  * textbook values (they vary with conditions).
  */
 

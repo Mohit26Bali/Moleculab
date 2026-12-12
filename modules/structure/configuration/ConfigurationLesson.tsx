@@ -44,7 +44,7 @@ function rowsFor(c: Configuration, opts: { from?: string; swap3d?: boolean; extr
   return rows;
 }
 
-/** FLAG (verify): hydrogen's n = 2 energy, and lithium's 2s (−5.39 eV, its ionisation energy) and 2p (1.85 eV higher). */
+/** NIST values: hydrogen's n = 2 energy, and lithium's 2s (−5.39 eV, its ionisation energy) and 2p (1.85 eV higher). */
 const H_N2: SubshellLevel[] = [
   { name: "2s", l: 0, energy: -3.4 },
   { name: "2p", l: 1, energy: -3.4 },

@@ -177,7 +177,7 @@ export function TitrationLesson() {
     symbols = <WorkingLines lines={[{ text: ml < 3 && acted ? "first drops: slow to decolourise" : status(OX_TITRATION, ml) }, ...(done ? [{ text: prettyEq(OX_TITRATION.balanced.equation), strong: true }, { text: "Mn²⁺ catalyses the reaction it produces" }] : [])]} />;
   } else if (round?.id === "acid") {
     const ml = acted ? addedAt(FE_TITRATION.endpointMl, prog) : 0;
-    // FLAG: the extra titre with HCl (≈ 10 %) is illustrative; it depends on conditions.
+    // Illustrative: the extra titre with HCl (≈ 10 %) is illustrative; it depends on conditions.
     const hclMl = ml * 1.1;
     see = (
       <div className="grid w-full grid-cols-2 gap-1">

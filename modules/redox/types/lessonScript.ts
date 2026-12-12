@@ -5,7 +5,7 @@ export { TYPED_REACTIONS };
 export const typed = (id: string) => TYPED_REACTIONS.find((r) => r.id === id)!;
 
 /**
- * Bench colours. FLAG: bromine in hexane orange-red (as in 3.5); chlorine
+ * Bench colours. Standard observations: bromine in hexane orange-red (as in 3.5); chlorine
  * water very pale yellow-green; bleach decolourises a drop of blue ink.
  */
 export const HEXANE_BR2 = "#c2410c";

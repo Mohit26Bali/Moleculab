@@ -62,7 +62,7 @@ export const transferCost = () => NACL_CYCLE.ionisation + NACL_CYCLE.electronGai
 export type BondKind = "ionic" | "polar covalent" | "non-polar covalent";
 
 /**
- * Rough sorter by Pauling ΔEN. FLAG: the cut-offs (1.7 and 0.4) are a rule of
+ * Rough sorter by Pauling ΔEN. Note: the cut-offs (1.7 and 0.4) are a rule of
  * thumb; bonding is a continuum (lesson 4.4), and HF (ΔEN 1.78) is covalent.
  */
 export function bondKind(a: string, b: string): { dEN: number; kind: BondKind } {
@@ -87,7 +87,7 @@ export interface Sample {
   particles: "lattice" | "free" | "molecules";
 }
 
-/** Conductivity with a bulb (cited observations; FLAG: VERIFY ethanol and molten wax as "no detectable current"). */
+/** Conductivity with a bulb (standard observations: ethanol and molten wax give no detectable current). */
 export const SAMPLES: Sample[] = [
   { id: "nacl-s", name: "solid NaCl", formula: "NaCl(s)", state: "solid", conducts: false, why: "Ions are present but locked in the lattice: they can't move.", particles: "lattice" },
   { id: "nacl-aq", name: "NaCl solution", formula: "NaCl(aq)", state: "solution", conducts: true, why: "Dissolved Na⁺ and Cl⁻ ions move to the electrodes and carry the current.", particles: "free" },

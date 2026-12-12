@@ -1,6 +1,8 @@
 /**
  * Flame-test colours (Practical F.1, salt analysis).
- * FLAG (verify against the lab manual): colours, and which emitters are atomic.
+ * Checked Dec 2026 against the NCERT Class XI lab manual (Table 7.8: Ca brick red,
+ * Sr crimson, Ba apple green, Cu green with a blue centre); Na and K are standard.
+ * Line wavelengths are NIST vacuum values.
  * Na and K colour the flame with lines from the metal atoms themselves; for
  * Ca, Sr, Ba and Cu most of the colour comes from small molecules formed in
  * the flame, which give broad bands rather than sharp lines.
@@ -36,5 +38,5 @@ export const FLAME_TESTS: FlameTest[] = [
   { symbol: "Ca", name: "Calcium", colourName: "brick red", flame: "#f97316", emitter: "molecule", source: "CaOH molecules (and some Ca atoms)", bands: [[550, 560], [600, 630]] },
   { symbol: "Sr", name: "Strontium", colourName: "crimson", flame: "#dc2626", emitter: "molecule", source: "SrOH and SrCl molecules", bands: [[600, 615], [635, 690]] },
   { symbol: "Ba", name: "Barium", colourName: "apple green", flame: "#a3e635", emitter: "molecule", source: "BaOH and BaO molecules", bands: [[505, 535]] },
-  { symbol: "Cu", name: "Copper", colourName: "blue-green", flame: "#2dd4bf", emitter: "molecule", source: "CuCl and CuOH molecules", bands: [[425, 455], [510, 545]] },
+  { symbol: "Cu", name: "Copper", colourName: "green with a blue centre", flame: "#2dd4bf", emitter: "molecule", source: "CuCl and CuOH molecules", bands: [[425, 455], [510, 545]] },
 ];

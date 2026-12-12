@@ -17,7 +17,7 @@ export const S_AGCL_NACL = solubilityWithCommonIon(AGCL, { ion: "anion", C: 0.1 
 
 /**
  * Brine as a saturation marker: [Na⁺][Cl⁻] = 6.1² at saturation.
- * FLAG: HCl gas raising [Cl⁻] by 2.0 mol L⁻¹ is an illustrative amount; the
+ * Illustrative: HCl gas raising [Cl⁻] by 2.0 mol L⁻¹ is an illustrative amount; the
  * crystal yield follows from it, ideal-solution style (qualitative only).
  */
 export const BRINE: SparinglySoluble = { formula: "NaCl", name: "sodium chloride", cation: "Na^+", anion: "Cl^-", p: 1, q: 1, Ksp: BRINE_SAT ** 2, colour: "#fafaf9" };

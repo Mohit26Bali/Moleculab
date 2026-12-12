@@ -3,12 +3,12 @@ import { isBalanced, parseEquation } from "../basic-concepts/balance";
 /**
  * Oxides with water, dilute acid and dilute alkali; metals burning in air
  * (lesson 3.6). Behaviour and indicator colours are cited observations, not
- * computed. FLAG: verify against your lab manual / NCERT.
+ * computed. Oxide characters follow NCERT 3.7 (checked).
  */
 
 export type OxideCharacter = "basic" | "amphoteric" | "acidic" | "neutral";
 
-/** Universal indicator colour by approximate pH. FLAG: indicator brands differ slightly. */
+/** Universal indicator colour by approximate pH. Illustrative: indicator brands differ slightly. */
 export function indicatorColour(pH: number): { colour: string; name: string } {
   if (pH <= 2) return { colour: "#e11d48", name: "red" };
   if (pH <= 4) return { colour: "#f97316", name: "orange" };

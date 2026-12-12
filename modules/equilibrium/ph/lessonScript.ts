@@ -11,7 +11,7 @@ export const ETH_ALPHA = alpha(0.1, KA_ETHANOIC).exact;
 
 /**
  * Bubbles drawn from [H₃O⁺] on a compressed (square-root) scale, so the weak
- * acid still shows a few. FLAG: illustrative; the real rate also depends on
+ * acid still shows a few. Illustrative; the real rate also depends on
  * the HA molecules reacting at the metal surface, so the gap is smaller than
  * the [H₃O⁺] ratio suggests.
  */

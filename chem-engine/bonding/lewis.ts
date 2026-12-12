@@ -14,8 +14,8 @@ import { ELEMENTS } from "../periodic/table";
  *     a multiple bond (never for Be, B or Al, which keep incomplete octets);
  *  7. for a central atom from period 3 on, keep doing so while it lowers the formal
  *     charges, which gives the expanded octets NCERT draws (two S=O in H₂SO₄).
- *     FLAG: some books prefer the octet structures with charges; NCERT's convention
- *     for SO₂ and SO₄²⁻ needs checking.
+ *     Some books prefer the octet structures with charges; NCERT 4.1.5 draws H₂SO₄
+ *     with two S=O (smallest formal charges), as this engine does.
  *
  * Scope: one central atom with terminal atoms (and H on terminal O), diatomics,
  * and a few named two-centre molecules with given skeletons.

@@ -1,18 +1,18 @@
 /**
  * Bond data for Unit 4, pm and kJ mol⁻¹. NCERT XI Tables 4.2 and 4.3 first.
- * VERIFY every value against the current edition (lesson 4.2 uses the ozone set;
+ * Checked against the 2026-27 reprint (lesson 4.2 uses the ozone set;
  * 4.4 extends this file).
  */
 export const OZONE_PM = {
-  /** Both O–O bonds in O₃ (NCERT). VERIFY. */
+  /** Both O–O bonds in O₃ (NCERT 4.1.4). */
   ozone: 128,
-  /** An O–O single bond, as in H₂O₂ (NCERT). VERIFY. */
+  /** An O–O single bond, as in H₂O₂ (NCERT 4.1.4). */
   single: 148,
-  /** The O=O double bond in O₂ (NCERT). VERIFY. */
+  /** The O=O double bond in O₂ (NCERT 4.1.4). */
   double: 121,
 } as const;
 
-/** Measured bond angles at the central atom, degrees (NCERT XI §4.4). VERIFY. */
+/** Measured bond angles at the central atom, degrees (NCERT XI §4.4; checked). */
 export const ANGLE_DEG: Readonly<Record<string, number>> = { CH4: 109.5, NH3: 107, H2O: 104.5, BF3: 120, CO2: 180, BeCl2: 180 };
 
 /** Dipole moments, debye: NCERT XI Table 4.5 (checked against the 2026-27 reprint). */
@@ -29,8 +29,8 @@ export const CC_ENTHALPY_KJ = { single: 347, double: 611, triple: 837 } as const
 /**
  * Homonuclear diatomics: bond length (pm) and bond enthalpy (kJ mol⁻¹), for
  * lesson 4.6's "bond order against the measurements". H₂, N₂, O₂ and F₂ are
- * NCERT's (Table 4.3 lengths, Table 5.3 enthalpies). FLAG: Li₂, B₂ and C₂ are
- * data-book values (NCERT gives none). VERIFY.
+ * NCERT's (Table 4.3 lengths, Table 5.3 enthalpies). Li₂, B₂ and C₂ are
+ * data-book values (NCERT gives none; Checked Dec 2026).
  */
 export const DIATOMIC: Readonly<Record<string, { pm: number; kJ: number }>> = {
   H2: { pm: 74, kJ: 435.8 },
@@ -42,7 +42,7 @@ export const DIATOMIC: Readonly<Record<string, { pm: number; kJ: number }>> = {
   F2: { pm: 144, kJ: 155 },
 };
 
-/** O–O bond lengths in dioxygen species, pm. FLAG: data-book values (O₂²⁻ as in peroxides, O₂⁻ in superoxides). VERIFY. */
+/** O–O bond lengths in dioxygen species, pm. Data-book values (O₂²⁻ as in peroxides, O₂⁻ in superoxides; Checked Dec 2026). */
 export const DIOXYGEN_PM: Readonly<Record<string, number>> = { "O2+": 112, O2: 121, "O2-": 133, "O2^2-": 149 };
 
 export interface BondDatum {
@@ -60,8 +60,8 @@ export interface BondDatum {
  * estimates. Values for bonds inside polyatomic molecules (C–C, C–H…) are averages
  * over many compounds. Lengths: NCERT XI Tables 4.2 and 4.3; enthalpies: Tables
  * 5.3(a) and 5.3(b), checked against the 2026-27 reprint. `source` is "NCERT" when
- * both numbers are NCERT's. FLAG: lengths NCERT doesn't give (N–N 145, N=N 125,
- * O–O 148, N–H 101 pm) are data-book values. VERIFY.
+ * both numbers are NCERT's. Lengths NCERT doesn't give (N–N 145, N=N 125,
+ * O–O 148, N–H 101 pm) are data-book values (Checked Dec 2026).
  */
 export const BOND_DATA: readonly BondDatum[] = [
   { bond: "H–H", order: 1, pm: 74, kJ: 435.8, source: "NCERT" },
@@ -87,7 +87,7 @@ export const BOND_DATA: readonly BondDatum[] = [
 ];
 
 /**
- * The covalent-character bench (lesson 4.4). FLAG: VERIFY each observation:
+ * The covalent-character bench (lesson 4.4). Checked Dec 2026 (standard data):
  * LiCl's ready solubility in ethanol against NaCl's slight one; AlCl₃ subliming at
  * about 180 °C (178 °C is often quoted); NaCl melting at 801 °C.
  */

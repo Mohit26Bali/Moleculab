@@ -117,7 +117,7 @@ export function describeSolution({
 
 /**
  * Density of pure water, g mL⁻¹, used as an approximation for dilute aqueous solutions.
- * FLAG (verify and cite): 0.99705 at 25 °C and 0.98804 at 50 °C (CRC Handbook values as remembered).
+ * 0.99705 at 25 °C and 0.98804 at 50 °C (CRC Handbook; Checked Dec 2026).
  */
 export const WATER_DENSITY_G_PER_ML = { 25: 0.99705, 50: 0.98804 } as const;
 

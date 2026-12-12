@@ -6,8 +6,8 @@ export const mol = parseSmiles;
 export const react = (smiles: string, r: Reagent) => addReagent(parseSmiles(smiles), r);
 
 /**
- * FLAG: ethene from ethanol with excess conc. H₂SO₄ at 443 K (the usual textbook
- * temperature; NCERT's text says only "heating"); bromine water
+ * Ethene from ethanol with excess conc. H₂SO₄ at 443 K (NCERT XII Ch. 7; the XI
+ * text says only "heating"); bromine water
  * orange → colourless; Baeyer's reagent (cold, dilute, alkaline KMnO₄) purple
  * → brown MnO₂. The peroxide effect works for HBr only.
  */

@@ -4,8 +4,8 @@
  * Sources, in order: NCERT XI Ch. 5 (Table 5.2 and the worked examples), then
  * the NBS Tables of Chemical Thermodynamic Properties (1982) as reprinted in the
  * CRC Handbook. Every species that NCERT lists (Table 5.2, Appendix VI) was checked
- * against the 2026-27 reprint and follows it. FLAG: Ba(OH)₂·8H₂O is from NBS tables
- * only (NCERT doesn't list it). VERIFY.
+ * against the 2026-27 reprint and follows it. Ba(OH)₂·8H₂O is from NBS tables
+ * only (NCERT doesn't list it; Checked Dec 2026).
  */
 
 export type Phase = "s" | "l" | "g" | "aq";
@@ -62,7 +62,7 @@ export const SPECIES: readonly Species[] = [
   sp("MgO(s)", -601.7, 26.9),
   sp("NaCl(s)", -411.2, 72.1),
   sp("O3(g)", 142.7, 238.9),
-  // The barium hydroxide + ammonium chloride reaction (5.6). FLAG: NBS values; VERIFY.
+  // The barium hydroxide + ammonium chloride reaction (5.6). NBS values (Checked Dec 2026).
   sp("Ba(OH)2·8H2O(s)", -3342.2, 427),
   sp("NH4Cl(s)", -314.4, 94.6),
   sp("BaCl2(aq)", -872.0, 122.6),
@@ -81,13 +81,13 @@ export function species(id: string): Species {
   return s;
 }
 
-/** Specific heat capacity of water (and, as an approximation, dilute solutions), J g⁻¹ K⁻¹. FLAG: NCERT 4.18. */
+/** Specific heat capacity of water (and, as an approximation, dilute solutions), J g⁻¹ K⁻¹. NCERT uses 4.18. */
 export const C_WATER = 4.18;
 
 /**
  * Enthalpies of neutralisation per mole of water formed, kJ mol⁻¹.
- * FLAG: data-book values (NCERT Class XI gives none): strong acid + strong base
- * −57.1; ethanoic acid + NaOH −55.8 (sources give −55 to −56.1). VERIFY.
+ * Data-book values (NCERT Class XI gives none): strong acid + strong base
+ * −57.1; ethanoic acid + NaOH −55.8 (sources give −55 to −56.1); Checked Dec 2026.
  */
 export const NEUTRALISATION_KJ: Readonly<Record<string, { dH: number; weak: boolean }>> = {
   HCl: { dH: -57.1, weak: false },
@@ -98,8 +98,8 @@ export const NEUTRALISATION_KJ: Readonly<Record<string, { dH: number; weak: bool
 export const BASES = ["NaOH", "KOH"] as const;
 
 /**
- * Enthalpies of solution at infinite dilution, kJ mol⁻¹. FLAG: data-book values;
- * VERIFY (NCERT quotes some in Ch. 5 and Class XII Ch. 1).
+ * Enthalpies of solution at infinite dilution, kJ mol⁻¹. Data-book values (Checked Dec 2026);
+ * NCERT quotes some in Ch. 5 and Class XII Ch. 1.
  */
 export const SOLUTION_KJ: Readonly<Record<string, number>> = {
   NaOH: -44.5,
@@ -127,16 +127,16 @@ export const COMBUSTION_KJ: Readonly<Record<string, number>> = {
 };
 
 /**
- * Water's phase changes. FLAG: ΔfusH 6.01 kJ mol⁻¹ and ΔfusS 22.0 J K⁻¹ mol⁻¹ at
+ * Water's phase changes. ΔfusH 6.01 (NCERT rounds to 6.00) kJ mol⁻¹ and ΔfusS 22.0 J K⁻¹ mol⁻¹ at
  * 273.15 K; ΔvapH 40.79 kJ mol⁻¹ at 373.15 K (44.0 at 298 K, 45.05 at 273 K); molar heat
- * capacity of liquid water 75.3 J K⁻¹ mol⁻¹. VERIFY.
+ * capacity of liquid water 75.3 J K⁻¹ mol⁻¹. Checked Dec 2026.
  */
 export const WATER_PHASE = { fusH: 6.01, fusS: 22.0, fusT: 273.15, vapH: 40.79, vapT: 373.15, vapH298: 44.0, vapH273: 45.05, cpLiquid: 75.3 } as const;
 
 /**
  * Integral enthalpy of solution of H₂SO₄ in n mol of water, kJ mol⁻¹ (the
- * dilution curve, lesson 5.5). FLAG: data-book values, to show the shape;
- * VERIFY (∞ dilution about −96 kJ mol⁻¹).
+ * dilution curve, lesson 5.5). Data-book (NBS) values, to show the shape
+ * (∞ dilution −96.2 kJ mol⁻¹; Checked Dec 2026).
  */
 export const H2SO4_DILUTION: readonly { n: number; dH: number }[] = [
   { n: 1, dH: -28.1 },
@@ -152,7 +152,7 @@ export const H2SO4_DILUTION: readonly { n: number; dH: number }[] = [
 
 /**
  * Bond enthalpies that differ from the averages in chem-data/bonds.ts because the
- * molecule is special. FLAG: C=O in CO₂ 799 kJ mol⁻¹ (the average over carbonyls
- * is 745). VERIFY.
+ * molecule is special. C=O in CO₂ 799 kJ mol⁻¹ (the average over carbonyls
+ * is NCERT's 741, Table 5.3).
  */
 export const BOND_OVERRIDES: Readonly<Record<string, Readonly<Record<string, number>>>> = { CO2: { "C=O": 799 } };

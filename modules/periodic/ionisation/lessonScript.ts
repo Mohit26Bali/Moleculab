@@ -22,7 +22,7 @@ export const valenceCost = (s: string, n: number) => Math.round(successiveIonisa
 
 /**
  * Neon's photoelectron spectrum: binding energy of each subshell, MJ mol⁻¹, and
- * electrons in it. Beyond NCERT. FLAG: binding energies (1s ≈ 870 eV, 2s ≈ 48.5 eV,
+ * electrons in it. Beyond NCERT. Binding energies (1s ≈ 870 eV, 2s ≈ 48.5 eV,
  * 2p = the first ionisation energy, 21.56 eV) need checking against a PES table.
  */
 export const NEON_PES = [

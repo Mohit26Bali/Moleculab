@@ -57,7 +57,7 @@ export function tablePosition(Z: number): { row: number; col: number; group: num
 /**
  * Ground-state configurations that differ from the plain Aufbau order above Z = 36 (measured;
  * NIST Atomic Spectra Database). Entries set the subshells that change; 0 empties one.
- * VERIFY against NIST ASD ground levels.
+ * Matches NIST ASD ground levels (checked).
  */
 const HEAVY_EXCEPTIONS: Record<number, Configuration> = {
   41: { "5s": 1, "4d": 4 }, // Nb

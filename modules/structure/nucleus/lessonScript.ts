@@ -20,7 +20,7 @@ export const AL_BACK = beyond(ALUMINIUM, 90);
 export const GOLD_UNDER5 = GOLD.filter((a) => a < 5).length / ALPHAS;
 export const D_GOLD_FM = closestApproach(KE, 79) * 1e15;
 export const COLLAPSE_S = collapseTime();
-export const FOIL_UM = (FOIL_ATOMS_PER_M2 / 5.9e28) * 1e6; // gold has about 5.9 × 10²⁸ atoms m⁻³ (FLAG)
+export const FOIL_UM = (FOIL_ATOMS_PER_M2 / 5.9e28) * 1e6; // gold has about 5.9 × 10²⁸ atoms m⁻³ (from its density)
 export const AU_AL_RATIO = fractionBeyond(Math.PI / 2, KE, 79, FOIL_ATOMS_PER_M2) / fractionBeyond(Math.PI / 2, KE, 13, FOIL_ATOMS_PER_M2);
 
 /** Moseley: measured √ν for Ca–Zn (simulated readings with 0.5 % noise), and atomic masses for comparison. */

@@ -21,7 +21,7 @@ export type Fuel = (typeof FUELS)[number];
  * Burning `grams` of fuel under a can of `waterG` water: a fraction `efficiency`
  * of the heat reaches the water (the rest heats the air and the can), with a
  * seeded reading error. Returns the temperature rise, °C.
- * FLAG: an efficiency of about a third is typical of a school spirit-burner
+ * Illustrative: an efficiency of about a third is typical of a school spirit-burner
  * experiment (a model value).
  */
 export function burnUnderCan(fuel: Fuel, grams: number, waterG: number, seed = 1, efficiency = 0.35): number {

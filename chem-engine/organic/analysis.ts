@@ -10,7 +10,7 @@ import { parseFormula } from "@/chem-engine/basic-concepts/formula";
  *   Na + X → NaX. With N and S both present and too little sodium, NaSCN forms;
  *   with excess sodium it breaks down to NaCN and Na₂S.
  *
- * FLAG: test colours and reagent order follow NCERT 8.10.2; the thiocyanate
+ * Test colours and reagent order follow NCERT 8.9.2 (checked); the thiocyanate
  * case (blood red, no Prussian blue) and its breakdown with excess sodium.
  */
 

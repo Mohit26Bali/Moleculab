@@ -6,13 +6,13 @@
  * With 4n π electrons and the same conditions it is antiaromatic (extra
  * unstable); if it isn't planar or fully conjugated it is non-aromatic.
  *
- * FLAG: enthalpies of hydrogenation (cyclohexene −120, cyclohexa-1,3-diene
- * −232, benzene −208 kJ mol⁻¹) and bond lengths (C–C 154, C=C 134, benzene
- * 139 pm) are standard textbook values.
+ * Enthalpies of hydrogenation (cyclohexene −120, cyclohexa-1,3-diene −232,
+ * benzene −208 kJ mol⁻¹) are standard data-book values; NCERT gives none.
+ * Bond lengths follow NCERT (Table 4.2: C–C 154, C=C 133; benzene 139 pm, 9.5.2).
  */
 
 export const H_HYDROGENATION = { cyclohexene: -120, cyclohexadiene: -232, benzene: -208 } as const;
-export const BOND_PM = { single: 154, double: 134, benzene: 139 } as const;
+export const BOND_PM = { single: 154, double: 133, benzene: 139 } as const;
 
 /** Kekulé's cyclohexatriene would release three times cyclohexene's enthalpy; the shortfall is the resonance energy. */
 export function resonanceEnergy() {

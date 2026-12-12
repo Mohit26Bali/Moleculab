@@ -4,19 +4,19 @@
  *
  * - COVALENT: half the distance between two bonded atoms. Source: Cordero et al.,
  *   "Covalent radii revisited", Dalton Trans. 2008, 2832. Single-bond values; for
- *   C the sp³ value; for Mn, Fe, Co the low-spin values. VERIFY against the paper.
+ *   C the sp³ value; for Mn, Fe, Co the low-spin values. Values match the paper's table.
  * - NCERT_ATOMIC: NCERT's printed "atomic radius" (Class XI Table 3.6; Ga from the
  *   p-block chapter; Zr and Hf from Class XII's d-block chapter). NCERT uses the
  *   metallic radius for metals and the covalent radius for non-metals, and says so;
  *   `kind` records which. Table 3.6's values checked against the 2026-27 reprint;
- *   VERIFY Ga, Zr and Hf (not in Table 3.6).
+ *   Zr 160 and Hf 159 checked in NCERT XII Ch. 4; Ga 135 is the older XI p-block table.
  * - VAN_DER_WAALS: half the closest distance between atoms that touch but don't bond.
  *   Source: Bondi, J. Phys. Chem. 1964, 68, 441; Mantina et al., J. Phys. Chem. A
  *   2009, 113, 5806 for the main-group elements Bondi lacks (Be, Ca, Sr, Ba, Rb, Cs,
  *   Al, Ga, Ge, As, Sb). Cross-checked against PubChem by scripts/verify-periodic-data.
  * - IONIC: Shannon, Acta Cryst. 1976, A32, 751, effective ionic radii at coordination
  *   number 6 (high-spin where it matters). Ionic radii depend on coordination number;
- *   the *order* within a series doesn't. VERIFY against the paper.
+ *   the *order* within a series doesn't. Values match the paper's table.
  */
 
 export const COVALENT_RADIUS_PM: Readonly<Record<string, number>> = {
@@ -79,7 +79,7 @@ export const IONIC_RADIUS_PM: readonly Ion[] = [
   ion("F", -1, 133), ion("Cl", -1, 181), ion("Br", -1, 196), ion("I", -1, 220),
 ];
 
-/** NCERT's own printed ionic radii (Pauling's older values), quoted in the text of Ch. 3. VERIFY. */
+/** NCERT's own printed ionic radii (Pauling's older values), quoted in the text of Ch. 3 (checked). */
 export const NCERT_IONIC_RADIUS_PM: Readonly<Record<string, number>> = { "Na+": 95, "F-": 136 };
 
 export function ionRadius(id: string): Ion {

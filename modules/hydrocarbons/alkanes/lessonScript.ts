@@ -6,7 +6,7 @@ export { COMBUSTION_KJ, combustionEquation, crackings, monohalogenation };
 export const halogenate = (smiles: string, x: "Cl" | "Br") => monohalogenation(parseSmiles(smiles), x);
 
 /**
- * FLAG: methane + chlorine shows no change in the dark; in diffuse sunlight
+ * Standard observations: methane + chlorine shows no change in the dark; in diffuse sunlight
  * the colour fades and HCl turns damp blue litmus red (direct sunlight can be
  * explosive). Cracking: hexane vapour over hot porcelain (or Al₂O₃) at
  * 773–973 K gives smaller alkanes and alkenes.

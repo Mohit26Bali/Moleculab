@@ -12,7 +12,7 @@ export const OX_TITRATION = titrate({ oxidant: PERM, reductant: OX, medium: "aci
 export const CHLORIDE = combine(PERM, { from: "Cl^-", to: "Cl2" }, "acid");
 
 /**
- * Bench colours. FLAG: Fe²⁺ pale green turning pale yellow (Fe³⁺); the first
+ * Bench colours. Standard observations (NCERT 7.3.3 for the pink end point): Fe²⁺ pale green turning pale yellow (Fe³⁺); the first
  * excess drop of KMnO₄ (≈ 2 × 10⁻⁵ M) is a faint pink; oxalic acid needs
  * warming to about 60 °C and the first drops decolourise slowly until Mn²⁺
  * builds up (autocatalysis).
@@ -50,7 +50,7 @@ export const ROUNDS: Round[] = [
     explanation: {
       see: "Purple drops vanish while there is iron(II) to react with. Then one drop leaves a faint pink that stays.",
       particles: "MnO₄⁻ is intensely purple; Mn²⁺ is almost colourless. Once the Fe²⁺ is gone, every new MnO₄⁻ ion survives.",
-      symbols: `${"MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O"}. One drop past the end point leaves about 2 × 10⁻⁵ M MnO₄⁻: enough to see.`,
+      symbols: `${"MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O"}. One drop past the end point leaves about 2 × 10⁻⁵ M MnO₄⁻: enough to see, since NCERT notes the pink shows from about 10⁻⁶ M.`,
     },
   },
   {

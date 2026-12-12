@@ -7,7 +7,7 @@ import type { Reaction } from "./reaction";
 /**
  * CaCO₃(s) ⇌ CaO(s) + CO₂(g) in a sealed vessel, for lesson 6.4. Kp = p(CO₂)
  * (in bar): the solids drop out. Kp at any T comes from Unit 5's ΔH° and ΔS°,
- * taken as constant. FLAG: this approximation runs high at kiln temperatures
+ * taken as constant. Note: this approximation runs high at kiln temperatures
  * (measured p(CO₂) is about 0.2 atm at 1073 K and 1 atm near 1170 K); stated
  * on the page.
  */

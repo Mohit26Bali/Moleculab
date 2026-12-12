@@ -6,7 +6,7 @@ export { COMPOUNDS, PreparationError, decarboxylate, eliminate, kolbe, route, wu
 export const mol = parseSmiles;
 
 /**
- * FLAG: soda lime is NaOH + CaO; sodium ethanoate + soda lime gives methane,
+ * Soda lime is NaOH + CaO (NCERT 9.2.2); sodium ethanoate + soda lime gives methane,
  * collected over water. Carcinogens: benzene (leukaemia), and polynuclear
  * aromatic hydrocarbons such as benzo[a]pyrene in soot, coal tar and
  * tobacco smoke (NCERT 9.6).

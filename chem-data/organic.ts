@@ -1,9 +1,9 @@
 /**
  * Bench data for Unit 8.
- * FLAG: test results are standard textbook observations (NaHCO₃ fizzes only
+ * Test results are standard textbook observations (NaHCO₃ fizzes only
  * with carboxylic acids; Tollens' reagent gives a silver mirror with
- * aldehydes, not ketones; esters smell fruity). VERIFY against NCERT and the
- * lab manual.
+ * aldehydes, not ketones; esters smell fruity). Checked Dec 2026; NCERT XII Ch. 8 has the
+ * aldehyde/acid tests.
  */
 
 export interface Bottle {
@@ -46,10 +46,10 @@ export const NAMING_PRESETS: { smiles: string; hint: string }[] = [
 
 /**
  * pKa values at 298 K for the electronic-effects lesson (8.4).
- * FLAG: CRC-style values (ethanoic 4.76, chloro- 2.86, dichloro- 1.29,
+ * CRC values (ethanoic 4.76, chloro- 2.86, dichloro- 1.29,
  * trichloro- 0.65, fluoro- 2.59, bromo- 2.90, iodo- 3.18, methanoic 3.75,
  * propanoic 4.87, butanoic 4.82, 2-chloro- 2.86, 3-chloro- 4.05, 4-chloro-
- * 4.52, phenol 10.0, ethanol ≈ 16). VERIFY.
+ * 4.52, phenol 10.0, ethanol ≈ 16); Checked Dec 2026.
  */
 export interface Acid {
   id: string;
@@ -81,7 +81,7 @@ export const acid = (id: string) => ACIDS.find((a) => a.id === id)!;
 
 /**
  * Carbocations for hyperconjugation. `alphaH` counts C–H bonds next to the
- * positive carbon. FLAG: the stability order 3° > 2° > 1° > methyl is
+ * positive carbon. The stability order 3° > 2° > 1° > methyl is
  * qualitative (NCERT).
  */
 export const CARBOCATIONS = [
@@ -92,10 +92,10 @@ export const CARBOCATIONS = [
 ];
 
 /**
- * Paper chromatography mixtures. FLAG: Rf values are illustrative (they depend
+ * Paper chromatography mixtures. Illustrative: Rf values (they depend
  * on the paper, the solvent and the ink brand); leaf pigments use a
  * propanone–petroleum ether solvent in which carotene runs nearly with the
- * front and chlorophyll b lowest. VERIFY against the lab manual.
+ * front and chlorophyll b lowest. (standard order).
  */
 export interface ChromaMixture {
   id: string;
@@ -136,7 +136,7 @@ export const CHROMA_MIXTURES: ChromaMixture[] = [
   },
 ];
 
-/** FLAG: benzoic acid solubility in water, g per 100 g (≈ 0.29 at 20 °C, ≈ 5.9 near 100 °C). VERIFY. */
+/** Benzoic acid solubility in water, g per 100 g (≈ 0.29 at 20 °C, ≈ 5.9 near 100 °C; Checked Dec 2026). */
 export const BENZOIC_SOLUBILITY: { T: number; s: number }[] = [
   { T: 0, s: 0.17 },
   { T: 20, s: 0.29 },
@@ -146,7 +146,7 @@ export const BENZOIC_SOLUBILITY: { T: number; s: number }[] = [
   { T: 100, s: 5.9 },
 ];
 
-/** Separation problems and the method that fits each. FLAG: the boiling points and the classic examples follow NCERT 8.8. */
+/** Separation problems and the method that fits each. The boiling points and the classic examples follow NCERT 8.8. */
 export const METHOD_CASES: { id: string; mixture: string; method: string; why: string }[] = [
   { id: "benzoic", mixture: "benzoic acid with a little coloured impurity", method: "crystallisation", why: "far more soluble hot than cold; the impurity stays in the cold solution" },
   { id: "camphor", mixture: "camphor (or naphthalene) mixed with sand", method: "sublimation", why: "camphor turns straight to vapour on heating and back to solid on a cold surface" },
@@ -175,7 +175,7 @@ export const ANALYSIS_COMPOUNDS: { id: string; name: string; formula: string }[]
 
 /**
  * Boiling points (°C) at 1 atm, by IUPAC name, for the isomer lesson (8.3).
- * FLAG: CRC Handbook values, rounded; NCERT quotes pentane 309.1 K,
+ * CRC Handbook values, rounded; NCERT quotes pentane 309.1 K,
  * 2-methylbutane 301 K, 2,2-dimethylpropane 282.5 K.
  */
 export const ISOMER_BP: Record<string, number> = {

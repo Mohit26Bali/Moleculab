@@ -7,7 +7,7 @@ export const mnState = (species: string) => MN.find((s) => s.species === species
 /**
  * The chemical chameleon: alkaline KMnO₄ with sugar, purple → green → brown
  * (MnO₂ settles). In acid with iron(II): purple → almost colourless (Mn²⁺).
- * FLAG: the colour sequence and timing are cited observations.
+ * The colour sequence is standard; the timing is illustrative.
  */
 export const CHAMELEON = ["MnO4^-", "MnO4^2-", "MnO2"];
 export const ACID_RUN = ["MnO4^-", "Mn^2+"];

@@ -19,7 +19,7 @@ export const arrowFor = (t: Transition, label?: string): LadderArrow => ({
   label: label ?? `${t.wavelengthNm.toFixed(1)} nm`,
 });
 
-/** Mercury, for Franck–Hertz: ground state and first excited state. FLAG: ionisation energy 10.44 eV. */
+/** Mercury, for Franck–Hertz: ground state and first excited state. Ionisation energy 10.44 eV (NIST). */
 export const MERCURY_IONISATION_EV = 10.44;
 export const MERCURY_LEVELS: LadderLevel[] = [
   { id: "g", energy: -MERCURY_IONISATION_EV * EV, label: "ground" },

@@ -5,7 +5,7 @@ import { canonicalForm } from "@/chem-engine/organic/isomers";
  * Preparing hydrocarbons (NCERT 9.2.2, 9.3.4, 9.4.3, 9.5.3) as edits on the
  * molecule graph, and a map of preparations for finding routes.
  *
- * FLAG: elimination follows Saytzeff's rule (the more substituted alkene is
+ * Elimination follows Saytzeff's rule (the more substituted alkene is
  * the major product); conditions as given in NCERT.
  */
 

@@ -5,7 +5,7 @@ export const DANIELL = galvanicCell("Zn", "Cu")!;
 export const CU_AG = galvanicCell("Cu", "Ag")!;
 
 /**
- * FLAG: the zinc-in-copper-sulfate beaker warming by a few degrees is
+ * Illustrative: the zinc-in-copper-sulfate beaker warming by a few degrees is
  * illustrative (it depends on amounts); a single Daniell cell (1.1 V) can't
  * light a red LED (about 1.8 V), but two in series can.
  */

@@ -7,7 +7,7 @@ import { isBalanced, parseEquation, type Equation } from "../basic-concepts/bala
  *
  * The general reaction: M → Mⁿ⁺ + n e⁻; 2H₂O + 2e⁻ → H₂ + 2OH⁻.
  *
- * FLAG (verify against your lab manual / NCERT XI Ch. 10 of the older syllabus):
+ * Standard observations (the older NCERT XI s-block chapter; checked):
  * the descriptions, Mg's slowness in cold water, Ca's milkiness, Al's protection
  * by its oxide layer.
  */

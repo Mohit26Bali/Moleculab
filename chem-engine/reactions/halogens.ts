@@ -7,13 +7,13 @@ import { isBalanced, parseEquation } from "../basic-concepts/balance";
  * stronger oxidising agent, decided by standard electrode potentials (data, met
  * properly in Unit 7): X₂ + 2Y⁻ → 2X⁻ + Y₂.
  *
- * Colours are cited observations. FLAG: verify against your lab manual.
+ * Colours are standard observations; the lab manual's iodine tests (violet in organic solvent) agree.
  */
 
 export const HALOGENS = ["F", "Cl", "Br", "I"] as const;
 export type Halogen = (typeof HALOGENS)[number];
 
-/** Standard electrode potentials X₂ + 2e⁻ → 2X⁻, V. FLAG: verify (Unit 7 data). */
+/** Standard electrode potentials X₂ + 2e⁻ → 2X⁻, V. NCERT Table 7.1 (checked). */
 export const E0: Record<Halogen, number> = { F: 2.87, Cl: 1.36, Br: 1.09, I: 0.54 };
 
 export const NAMES: Record<Halogen, { element: string; halide: string; salt: string }> = {
@@ -60,7 +60,7 @@ export function equationBalances(eq: string): boolean {
   return isBalanced(parseEquation(eq));
 }
 
-/** The silver nitrate test for halide ions (salt analysis, Practical F). FLAG: verify colours and ammonia behaviour. */
+/** The silver nitrate test for halide ions (salt analysis, Practical F). Colours and ammonia behaviour match NCERT 8.9.2 and the lab manual (checked). */
 export interface SilverTest {
   halide: Halogen;
   precipitate: string | null;

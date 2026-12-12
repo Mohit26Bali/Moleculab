@@ -8,8 +8,9 @@ import { neighbours, type Molecule } from "@/chem-engine/organic/molecule";
  * (33 %) > sp³ (25 %). A base removes an H only if the acid is stronger
  * (lower pKa) than the base's own conjugate acid.
  *
- * FLAG: pKa values (ethyne 25, ethene 44, ethane 50, water 15.7, ammonia
- * 38) and bond data (C–C 154 pm / 348 kJ mol⁻¹, C=C 134 / 614, C≡C 120 / 839).
+ * pKa values are standard data-book ones (ethyne 25, ethene 44, ethane 50,
+ * water 15.7, ammonia 38); NCERT gives none. Bond data follow NCERT Tables 4.2
+ * and 5.3, as chem-data/bonds.ts does.
  */
 
 export const CH_ACIDS = [
@@ -25,9 +26,9 @@ export const BASES = [
 ] as const;
 
 export const CC_BONDS = [
-  { bond: "C–C", pm: 154, kJ: 348, hybrid: "sp³", angle: "109.5°" },
-  { bond: "C=C", pm: 134, kJ: 614, hybrid: "sp²", angle: "120°" },
-  { bond: "C≡C", pm: 120, kJ: 839, hybrid: "sp", angle: "180°" },
+  { bond: "C–C", pm: 154, kJ: 347, hybrid: "sp³", angle: "109.5°" },
+  { bond: "C=C", pm: 133, kJ: 611, hybrid: "sp²", angle: "120°" },
+  { bond: "C≡C", pm: 120, kJ: 837, hybrid: "sp", angle: "180°" },
 ] as const;
 
 /** Does the base pull H⁺ off this C–H acid? (Reaction favoured when pKa(acid) < pKa(conjugate acid of base).) */

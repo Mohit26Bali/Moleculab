@@ -1,6 +1,6 @@
 /**
- * Boiling points, °C, for lesson 4.7. FLAG: common data-book values; VERIFY each
- * (sources differ by a degree or two, e.g. SnH₄ −52, SbH₃ −17, H₂Te −2).
+ * Boiling points, °C, for lesson 4.7. Common data-book values (Checked Dec 2026; sources differ by a degree or two,
+ * e.g. SnH₄ −52, SbH₃ −17, H₂Te −2).
  */
 export interface Hydride {
   formula: string;
@@ -36,18 +36,18 @@ export const HYDRIDE_BP: Readonly<Record<14 | 15 | 16 | 17, readonly Hydride[]>>
   ],
 };
 
-/** FLAG: ethanol 78 °C, dimethyl ether −24 °C (both C₂H₆O). VERIFY. */
+/** Ethanol 78 °C, dimethyl ether −24 °C (both C₂H₆O); Checked Dec 2026. */
 export const ISOMER_BP: Readonly<Record<string, number>> = { C2H5OH: 78, CH3OCH3: -24 };
 
 /**
- * FLAG: nitrophenols. o-Nitrophenol is steam-volatile (intramolecular H bond);
+ * Nitrophenols (NCERT Fig. 4.22 for the intramolecular H bond). o-Nitrophenol is steam-volatile (intramolecular H bond);
  * p-nitrophenol is not. Boiling points: ortho 214 °C; para 279 °C (with
- * decomposition). Melting points: ortho 45 °C, para 114 °C. VERIFY.
+ * decomposition). Melting points: ortho 45 °C, para 114 °C. Checked Dec 2026.
  */
 export const NITROPHENOL = {
   ortho: { bpC: 214, mpC: 45, steamVolatile: true },
   para: { bpC: 279, mpC: 114, steamVolatile: false },
 } as const;
 
-/** FLAG: densities near 0 °C, g cm⁻³: ice 0.917, liquid water 1.000. VERIFY. */
+/** Densities near 0 °C, g cm⁻³: ice 0.917, liquid water 1.000 (Checked Dec 2026). */
 export const WATER_DENSITY = { ice: 0.917, liquid: 1.0 } as const;

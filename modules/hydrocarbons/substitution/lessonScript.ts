@@ -4,7 +4,7 @@ import { ASSERTION_REASON_OPTIONS, type CheckQuestion, type Option } from "@/com
 export { REACTIONS, SUBSTITUENTS, substitute, substituent };
 
 /**
- * FLAG: nitration below 60 °C (333 K) gives mainly nitrobenzene, a pale
+ * Standard observations: nitration below 60 °C (333 K) gives mainly nitrobenzene, a pale
  * yellow oil, denser than water, smelling of bitter almonds. Methylbenzene
  * reacts faster (about 25 times); nitrobenzene needs fuming HNO₃ and ~100 °C.
  * Benzene itself is carcinogenic: school labs use methylbenzene (9.8).

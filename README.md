@@ -118,8 +118,8 @@ Serve it over HTTPS; the host handles that.
 ## Known limitations
 
 - **What has been checked against NCERT.** Every numeric data table the app uses was compared value by value with the NCERT Class XI textbook (Reprint 2026-27), including its appendices: Ka, Kb, Ksp, E°, radii, electronegativities, electron gain enthalpies, dipole moments, work functions, bond lengths and enthalpies, ΔfH° and S°, and alkane boiling points. All 597 lesson questions (287 check-yourself questions and 310 prediction rounds) were worked through and their marked answers confirmed. The app now follows NCERT's figures. The exceptions are explained in the code: ethanol's ΔcH° (−1367, because NCERT's rounded −1368 would break its own Hess cycle) and ethane's melting point (NCERT prints 101 K; measured 90.4 K).
-- **Still not fully fact-checked.** About 130 descriptive items in the code are marked `FLAG:`: colours, observations, reaction conditions, and a few data-book values NCERT doesn't give (hydration enthalpies, Li₂/B₂/C₂ bond data). They were typed from memory or a single source and still need reading against the book.
-- **Where NCERT is inconsistent, the page says so.** NCERT gives three different values for the ammonia K_c at 500 K, and an N₂O₄ Kp at 298 K (0.98) that its own thermodynamic data don't support (≈ 0.15). Lesson 6.3 and the Unit 6 toolbox show notes explaining this.
+- **Descriptive facts checked too.** Every colour, observation and reaction condition in the code was checked against NCERT XI and XII, the NCERT Class XI *Laboratory Manual* (flame tests, halide tests), or standard data (NIST, CIAAW 2024, CRC) where NCERT gives none. That check corrected a few values: leftover bond data in two hydrocarbon tables, Zr’s atomic weight, krypton’s Z_eff, gallium’s melting point in °C, and MgO’s lattice enthalpy. Model and animation numbers are labelled illustrative in the code.
+- **Where NCERT is inconsistent, the page says so.** NCERT gives three different values for the ammonia K_c at 500 K, and an N₂O₄ Kp at 298 K (0.98) that its own thermodynamic data don’t support (≈ 0.15); lesson 6.3 and the Unit 6 toolbox explain this. Its answer to the cyanamide problem (Ex. 5.8) treats the solid as a gas (−743.9 instead of −741.5 kJ mol⁻¹); lesson 5.2 notes it.
 - **Textbook values, not always the latest data.** Where NCERT prints an older value, the app uses NCERT's. Examples: Ksp(CaF₂) 5.3 × 10⁻⁹, against about 3.5 × 10⁻¹¹ in modern tables; E°(Au³⁺/Au) +1.40 V, against +1.50 V.
 - **Simplified models, stated on the pages.** Ideal gases and dilute solutions are assumed, with concentrations in place of activities. ΔH and ΔS are taken as independent of temperature, and the calorimeter's own heat capacity is ignored. Animations and simulated readings are illustrative, not measured data.
 - **Limited chemistry scope.**
@@ -135,7 +135,6 @@ Serve it over HTTPS; the host handles that.
 
 | Priority | Improvement | Why |
 |---|---|---|
-| High | Read the remaining ~130 descriptive `FLAG:` items against the NCERT text | The numeric data and the questions are checked; observations and conditions are not |
 | High | Publish the test suite (or a CI job that runs it) | Contributors can't currently check their changes |
 | Medium | Raise the contrast of "not lit" table cells and heat-map labels | Meets WCAG AA without changing the layout |
 | Medium | A screen-reader pass over the SVG scenes and the drag interactions | Only keyboard focus has been checked so far |

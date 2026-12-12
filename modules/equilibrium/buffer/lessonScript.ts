@@ -18,9 +18,9 @@ export const CAPACITY = {
 };
 
 /**
- * Blood plasma at 37 °C. FLAG: [HCO₃⁻] ≈ 24 mmol L⁻¹, dissolved CO₂ (counted
+ * Blood plasma at 37 °C. [HCO₃⁻] ≈ 24 mmol L⁻¹, dissolved CO₂ (counted
  * as H₂CO₃) ≈ 1.2 mmol L⁻¹, pKa ≈ 6.1 at 37 °C, normal pH 7.35–7.45 (standard
- * physiology values; VERIFY). Modelled as a closed beaker: in the body,
+ * physiology values; Checked Dec 2026). Modelled as a closed beaker: in the body,
  * breathing out CO₂ keeps the ratio near 20:1.
  */
 export const BLOOD_PKA = 6.1;

@@ -49,7 +49,7 @@ export function simulateNuclear(count: number, keMeV: number, Z: number, rng: Rn
 /**
  * Thomson's model: positive charge spread through the atom, so no single atom
  * can deflect an α by more than a tiny angle; passing many atoms gives a random
- * spread of about a degree. FLAG: illustrative spread.
+ * spread of about a degree. Illustrative spread.
  */
 export function simulateThomson(count: number, rng: Rng, spreadDeg = 0.8): number[] {
   return Array.from({ length: count }, () => Math.abs(gaussian(rng)) * spreadDeg);

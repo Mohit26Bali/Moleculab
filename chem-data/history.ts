@@ -1,5 +1,7 @@
 /**
- * Data for lesson 3.1 (the history of the periodic table). VERIFY every entry.
+ * Data for lesson 3.1 (the history of the periodic table). Checked Dec 2026: the
+ * predictions match NCERT Table 3.3; the 63 elements of 1869, densities and
+ * discovery years are standard history-of-chemistry values.
  *
  * - KNOWN_1869: the 63 elements known when Mendeleev published (1869). Didymium,
  *   then thought to be an element, is left out; fluorine is included (its compounds
@@ -36,14 +38,14 @@ export const MENDELEEV_PREDICTIONS: Prediction[] = [
     found: "Ga",
     foundYear: 1875,
     predicted: { mass: 68, density: 5.9, oxide: "E2O3", chloride: "ECl3", meltingPoint: "low" },
-    actual: { mass: 70, density: 5.94, oxide: "Ga2O3", chloride: "GaCl3", meltingPoint: "30.2 °C (303 K)" },
+    actual: { mass: 70, density: 5.94, oxide: "Ga2O3", chloride: "GaCl3", meltingPoint: "29.8 °C (302.9 K)" },
   },
   {
     name: "eka-silicon",
     found: "Ge",
     foundYear: 1886,
     predicted: { mass: 72, density: 5.5, oxide: "EO2", chloride: "ECl4", meltingPoint: "high" },
-    actual: { mass: 72.6, density: 5.36, oxide: "GeO2", chloride: "GeCl4", meltingPoint: "958 °C (1231 K)" },
+    actual: { mass: 72.6, density: 5.36, oxide: "GeO2", chloride: "GeCl4", meltingPoint: "1231 K as NCERT prints (measured 1211 K, 938 °C)" },
   },
 ];
 

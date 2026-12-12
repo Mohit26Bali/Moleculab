@@ -16,7 +16,7 @@ export interface MetalCouple {
   E0: number;
   /** Salt used for the solution on the bench. */
   salt: string;
-  /** Colour of the solution of this ion (null: colourless). FLAG: cited observations. */
+  /** Colour of the solution of this ion (null: colourless). Standard observations. */
   ionColour: string | null;
   /** Colour of the metal strip, and of the metal when it deposits (often darker, finely divided). */
   metalColour: string;
@@ -46,9 +46,9 @@ export const TILE_METALS = ["Mg", "Zn", "Fe", "Cu", "Ag"];
 
 /**
  * Colours of the common oxidation states of Mn, Cr and Fe in water.
- * FLAG: cited observations (MnO₄⁻ purple, MnO₄²⁻ green, MnO₂ brown-black
+ * Standard observations (MnO₄⁻ purple, MnO₄²⁻ green, MnO₂ brown-black
  * solid, Mn²⁺ very pale pink; Cr₂O₇²⁻ orange, CrO₄²⁻ yellow, Cr³⁺ green;
- * Fe³⁺ yellow-brown, Fe²⁺ pale green). VERIFY.
+ * Fe³⁺ yellow-brown, Fe²⁺ pale green); Checked Dec 2026.
  */
 export interface StateColour {
   species: string;
@@ -81,7 +81,7 @@ export const STATE_COLOURS: Record<string, StateColour[]> = {
 /**
  * Redox couples for half-equations (oxidised form / reduced form), for 7.5
  * and 7.6. `medium` marks couples that only make sense in acid or in base.
- * FLAG: the couples and the colours are standard textbook ones; VERIFY.
+ * The couples and the colours are standard textbook ones (Checked Dec 2026).
  */
 export interface HalfCouple {
   id: string;

@@ -6,7 +6,7 @@
  * eclipsed conformations (φ = 0°, 120°, 240°) V = 12.5 kJ mol⁻¹ above the
  * staggered ones (60°, 180°, 300°).
  *
- * FLAG: the barrier (12.5 kJ mol⁻¹, NCERT) and the boiling points (CRC).
+ * The barrier (12.5 kJ mol⁻¹, NCERT) and the boiling points (CRC).
  */
 
 export const BARRIER_KJ = 12.5;

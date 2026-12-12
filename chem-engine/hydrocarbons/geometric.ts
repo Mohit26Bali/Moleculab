@@ -9,7 +9,7 @@ import { neighbours, type Molecule } from "@/chem-engine/organic/molecule";
  *
  * cis/trans here refers to the larger group on each carbon (by number of
  * heavy atoms), which is the usual school convention; E/Z (CIP priorities)
- * is Class XII. FLAG.
+ * is Class XII.
  */
 
 export interface AlkeneEnd {

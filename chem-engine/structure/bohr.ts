@@ -99,7 +99,7 @@ export function absorptionLines(startLevel: number, maxN = 7, Z = 1): Transition
 
 // ── Franck–Hertz ──
 
-/** FLAG (verify and cite): mercury's first excitation energy, eV (253.7 nm line). */
+/** NIST: mercury's first excitation energy, eV (253.7 nm line). */
 export const MERCURY_EXCITATION_EV = 4.887;
 
 /**

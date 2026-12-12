@@ -51,7 +51,7 @@ export interface Round {
   explanation: { see: string; particles: string; symbols: string };
 }
 
-/** FLAG: the reasons given for the bp differences (branching and London forces; a less exposed OH in propan-2-ol). */
+/** The reasons given for the bp differences (branching and London forces; a less exposed OH in propan-2-ol). */
 export const ROUNDS: Round[] = [
   {
     id: "pentanes",
