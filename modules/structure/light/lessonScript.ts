@@ -181,7 +181,7 @@ export const CHECK_QUESTIONS: CheckQuestion[] = [
       { id: "a", label: `${((PLANCK * 5e14 * AVOGADRO) / 1000).toFixed(1)} kJ` },
       { id: "b", label: `${sci(PLANCK * 5e14, 2)} kJ` },
       { id: "c", label: `${((PLANCK * 5e14 * AVOGADRO) / 1e6).toFixed(3)} kJ` },
-      { id: "d", label: `${((PLANCK * AVOGADRO) / 5e14).toExponential(2)} kJ` },
+      { id: "d", label: `${sci((PLANCK * AVOGADRO) / 5e14, 2)} kJ` },
     ],
     correct: "a",
     explanation: `E = hν = 6.626 × 10⁻³⁴ × 5.0 × 10¹⁴ = ${sci(PLANCK * 5e14, 3)} J per photon; × Nₐ = ${((PLANCK * 5e14 * AVOGADRO) / 1000).toFixed(1)} kJ mol⁻¹.`,

@@ -130,7 +130,7 @@ export const CHECK_QUESTIONS: CheckQuestion[] = [
       { id: "d", label: "All equal" },
     ],
     correct: "a",
-    explanation: "120 < 134 < 154 pm: higher bond order, shorter bond.",
+    explanation: "120 < 133 < 154 pm (NCERT Table 4.2): higher bond order, shorter bond.",
   },
   {
     id: "fajans",

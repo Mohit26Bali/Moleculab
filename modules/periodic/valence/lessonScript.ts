@@ -1,6 +1,7 @@
 import { IONIC_RADIUS_PM } from "@/chem-data/radii";
 import { oxidationRange, typicalFormula } from "@/chem-engine/periodic/valence";
 import { ASSERTION_REASON_OPTIONS, type CheckQuestion, type Option } from "@/components/lesson/types";
+import { formatFormula } from "@/lib/formatFormula";
 
 export const PERIOD_3_OXIDES = ["Na2O", "MgO", "Al2O3", "SiO2", "P4O10", "SO2"];
 export const AMPHOTERIC_TESTS = [
@@ -217,7 +218,7 @@ export const CHECK_QUESTIONS: CheckQuestion[] = [
       { id: "d", label: "MgP₂" },
     ],
     correct: "a",
-    explanation: `Mg valence 2, P valence 3 (18 − 15): ${typicalFormula("Mg", "P").formula}.`,
+    explanation: `Mg valence 2, P valence 3 (18 − 15): ${formatFormula(typicalFormula("Mg", "P").formula)}.`,
   },
   {
     id: "amph",

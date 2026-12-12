@@ -28,6 +28,8 @@ export const S_BASO4 = molarSolubility(BASO4);
 export const BASO4_G_PER_L = S_BASO4 * molarMass("BaSO4");
 export const BA_MG_PER_L = S_BASO4 * molarMass("Ba") * 1000;
 export const BACL2_G_PER_L = BACL2_SOLUBILITY * molarMass("BaCl2");
+/** Ba²⁺ in saturated BaCl₂, g per litre (to compare like with like with BaSO₄'s Ba²⁺). */
+export const BACL2_BA_G_PER_L = BACL2_SOLUBILITY * molarMass("Ba");
 
 export type RoundId = "threshold" | "solubility" | "brine" | "barium";
 
@@ -116,7 +118,7 @@ export const ROUNDS: Round[] = [
     runMs: 3500,
     explanation: {
       see: "It stays a white suspension: almost none of it dissolves.",
-      particles: `Saturated BaSO₄ holds only ${sci(S_BASO4, 1)} mol L⁻¹ of Ba²⁺, about ${BA_MG_PER_L.toFixed(1)} mg per litre. Soluble BaCl₂ would give about ${Math.round(BACL2_G_PER_L)} g per litre.`,
+      particles: `Saturated BaSO₄ holds only ${sci(S_BASO4, 1)} mol L⁻¹ of Ba²⁺, about ${BA_MG_PER_L.toFixed(1)} mg per litre. Soluble BaCl₂ dissolves to about ${Math.round(BACL2_G_PER_L)} g per litre, which is about ${Math.round(BACL2_BA_G_PER_L)} g of Ba²⁺.`,
       symbols: `BaSO₄(s) ⇌ Ba²⁺ + SO₄²⁻, Ksp = 1.1 × 10⁻¹⁰ = s², s = ${sci(S_BASO4, 2)} M (${(BASO4_G_PER_L * 1000).toFixed(1)} mg of BaSO₄ per litre). Barium's heavy nuclei block X-rays, so the gut shows up.`,
     },
   },

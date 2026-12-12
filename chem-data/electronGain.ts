@@ -55,10 +55,10 @@ export const ELECTRON_GAIN_KJ: Readonly<Record<string, ElectronGain>> = {
 };
 
 /**
- * Bond enthalpies of the halogen molecules, kJ mol⁻¹, and hydration enthalpies of
- * the halide ions, kJ mol⁻¹ (lesson 3.5's fluorine twist). VERIFY: these are
- * commonly quoted textbook values; hydration enthalpies differ between tables by
- * 10–20 kJ mol⁻¹, which doesn't change the conclusion.
+ * Bond enthalpies of the halogen molecules, kJ mol⁻¹ (NCERT XI Table 5.3(a)), and
+ * hydration enthalpies of the halide ions, kJ mol⁻¹ (lesson 3.5's fluorine twist).
+ * FLAG: the hydration enthalpies are commonly quoted textbook values (NCERT XI gives
+ * none); tables differ by 10–20 kJ mol⁻¹, which doesn't change the conclusion. VERIFY.
  */
-export const HALOGEN_BOND_KJ: Readonly<Record<string, number>> = { F: 158, Cl: 242, Br: 193, I: 151 };
+export const HALOGEN_BOND_KJ: Readonly<Record<string, number>> = { F: 155, Cl: 243, Br: 192, I: 151 };
 export const HALIDE_HYDRATION_KJ: Readonly<Record<string, number>> = { F: -506, Cl: -364, Br: -335, I: -293 };

@@ -200,7 +200,7 @@ export const CHECK_QUESTIONS: CheckQuestion[] = [
   {
     id: "mass",
     format: "Numerical",
-    prompt: ["Using e = 1.602 × 10⁻¹⁹ C and e/m = 1.759 × 10¹¹ C kg⁻¹, the mass of the electron is:"],
+    prompt: ["Using NCERT's values e = 1.602176 × 10⁻¹⁹ C and e/m = 1.758820 × 10¹¹ C kg⁻¹, the mass of the electron is:"],
     options: [
       { id: "a", label: `${sci(ELEMENTARY_CHARGE / ELECTRON_E_OVER_M, 3)} kg` },
       { id: "b", label: `${sci(ELEMENTARY_CHARGE * ELECTRON_E_OVER_M, 3)} kg` },
@@ -208,7 +208,7 @@ export const CHECK_QUESTIONS: CheckQuestion[] = [
       { id: "d", label: `${sci(PROTON_MASS, 3)} kg` },
     ],
     correct: "a",
-    explanation: `m = e ÷ (e/m) = 1.602 × 10⁻¹⁹ ÷ 1.759 × 10¹¹ = ${sci(ELEMENTARY_CHARGE / ELECTRON_E_OVER_M, 3)} kg.`,
+    explanation: `m = e ÷ (e/m) = 1.602176 × 10⁻¹⁹ ÷ 1.758820 × 10¹¹ = ${sci(ELEMENTARY_CHARGE / ELECTRON_E_OVER_M, 3)} kg.`,
   },
   {
     id: "ar",

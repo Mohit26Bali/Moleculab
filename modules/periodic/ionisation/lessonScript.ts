@@ -31,8 +31,8 @@ export const NEON_PES = [
   { subshell: "2p", mj: 2.08, electrons: 6 },
 ];
 
-/** Lithium's standard electrode potential, V (data; Unit 7). FLAG: verify. */
-export const LI_E0 = -3.04;
+/** Lithium's standard electrode potential, V: NCERT XI Table 7.1. */
+export const LI_E0 = -3.05;
 /** For display, with a true minus sign. */
 export const LI_E0_TEXT = `−${Math.abs(LI_E0).toFixed(2)}`;
 

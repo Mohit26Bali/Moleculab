@@ -72,6 +72,7 @@ Other scripts:
 | `npm test` | Vitest (see *Tests* below) |
 | `npm run verify:data` | Cross-checks periodic data against an online reference (needs network; see *Tests*) |
 | `npm run facts` | Collects every `FLAG:` comment (a fact still to verify) into `docs/facts-to-verify.md` |
+| `npm run facts:check` | Cross-checks data tables against Wikidata and searches the NCERT textbook text for each `FLAG:`, writing `docs/facts-review.md`. The checker script and the NCERT PDFs are kept locally (set `NCERT_BOOKS` to the PDF folder); needs the network and `pdftotext` |
 
 ### Environment variables
 
@@ -116,7 +117,9 @@ Serve it over HTTPS; the host handles that.
 
 ## Known limitations
 
-- **Not fully fact-checked.** About 175 values and observations in the code are marked `FLAG:` because they were typed from memory or a single source and still need checking against NCERT and a data book. These include some Ksp values, colours of precipitates, and conditions of reactions. The independent reference tests cover the core constants and data, not every flagged item.
+- **What has been checked against NCERT.** Every numeric data table the app uses was compared value by value with the NCERT Class XI textbook (Reprint 2026-27), including its appendices: Ka, Kb, Ksp, E°, radii, electronegativities, electron gain enthalpies, dipole moments, work functions, bond lengths and enthalpies, ΔfH° and S°, and alkane boiling points. All 597 lesson questions (287 check-yourself questions and 310 prediction rounds) were worked through and their marked answers confirmed. The app now follows NCERT's figures. The exceptions are explained in the code: ethanol's ΔcH° (−1367, because NCERT's rounded −1368 would break its own Hess cycle) and ethane's melting point (NCERT prints 101 K; measured 90.4 K).
+- **Still not fully fact-checked.** About 130 descriptive items in the code are marked `FLAG:`: colours, observations, reaction conditions, and a few data-book values NCERT doesn't give (hydration enthalpies, Li₂/B₂/C₂ bond data). They were typed from memory or a single source and still need reading against the book.
+- **Where NCERT is inconsistent, the page says so.** NCERT gives three different values for the ammonia K_c at 500 K, and an N₂O₄ Kp at 298 K (0.98) that its own thermodynamic data don't support (≈ 0.15). Lesson 6.3 and the Unit 6 toolbox show notes explaining this.
 - **Textbook values, not always the latest data.** Where NCERT prints an older value, the app uses NCERT's. Examples: Ksp(CaF₂) 5.3 × 10⁻⁹, against about 3.5 × 10⁻¹¹ in modern tables; E°(Au³⁺/Au) +1.40 V, against +1.50 V.
 - **Simplified models, stated on the pages.** Ideal gases and dilute solutions are assumed, with concentrations in place of activities. ΔH and ΔS are taken as independent of temperature, and the calorimeter's own heat capacity is ignored. Animations and simulated readings are illustrative, not measured data.
 - **Limited chemistry scope.**
@@ -132,7 +135,7 @@ Serve it over HTTPS; the host handles that.
 
 | Priority | Improvement | Why |
 |---|---|---|
-| High | Work through the 175 `FLAG:` items against NCERT and a data book | Correctness is the point of the project |
+| High | Read the remaining ~130 descriptive `FLAG:` items against the NCERT text | The numeric data and the questions are checked; observations and conditions are not |
 | High | Publish the test suite (or a CI job that runs it) | Contributors can't currently check their changes |
 | Medium | Raise the contrast of "not lit" table cells and heat-map labels | Meets WCAG AA without changing the layout |
 | Medium | A screen-reader pass over the SVG scenes and the drag interactions | Only keyboard focus has been checked so far |
@@ -140,6 +143,7 @@ Serve it over HTTPS; the host handles that.
 | Medium | Wider SMILES support (aromatic atoms, stereo) and N/S naming | Units 8–9 benches would accept more molecules |
 | Low | Class XII units, starting with Solutions | The next part of the syllabus |
 | Low | Show modern data values beside NCERT's where they differ | Makes the textbook-versus-data-book gap visible |
+| Low | Use NCERT's six H₂/I₂/HI experiments (Table 6.2) in lesson 6.2 instead of illustrative mixtures | The lesson would match the book row for row |
 
 ## Licence
 
