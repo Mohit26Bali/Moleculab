@@ -1,11 +1,15 @@
 /** Built lessons, in syllabus order. The home page reads this; add an entry when a lesson ships. */
 export interface LessonEntry {
+  /** Class XI unless marked XII. */
+  grade?: "XI" | "XII";
   href: string;
   number: string;
   unit: string;
   title: string;
   blurb: string;
 }
+
+export const gradeOf = (l: LessonEntry) => l.grade ?? "XI";
 
 export const LESSONS: LessonEntry[] = [
   {
@@ -553,5 +557,23 @@ export const LESSONS: LessonEntry[] = [
     unit: "Unit 9 · Hydrocarbons",
     title: "Unit 9 Toolbox",
     blurb: "The Unit 9 benches on one page, for revision: the addition machine, halogenation ratios, Hückel's aromaticity checker, the directing-group table, and preparations with the route finder.",
+  },
+
+  // ── Class XII ──
+  {
+    grade: "XII",
+    href: "/modules/solutions/1-1",
+    number: "1.1",
+    unit: "Unit 1 · Solutions",
+    title: "Mixing, and measuring how much",
+    blurb: "Mix antifreeze and read a saline drip; count how few molecules a 20 % label means, warm a flask to see molarity drift, and put a metal that drinks hydrogen on NCERT's table of solutions.",
+  },
+  {
+    grade: "XII",
+    href: "/modules/solutions/1-2",
+    number: "1.2",
+    unit: "Unit 1 · Solutions",
+    title: "How much will dissolve?",
+    blurb: "Salt and mothballs in water and benzene, saltpetre in hot water, a piston pushing nitrogen into water, and a pond losing oxygen on a warm afternoon: like dissolves like, and Henry's law.",
   },
 ];

@@ -17,7 +17,7 @@ export default function Home() {
 
       <section className="relative mx-auto flex w-full max-w-6xl flex-col gap-8 px-4 pt-10 pb-16 sm:px-6 lg:pt-14">
         <div className="flex max-w-3xl flex-col gap-4">
-          <p className="text-xs font-semibold tracking-widest text-foreground-muted uppercase">CBSE Chemistry · Class XI</p>
+          <p className="text-xs font-semibold tracking-widest text-foreground-muted uppercase">CBSE Chemistry · Class XI–XII</p>
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
             Chemistry, from the flask{" "}
             <span className="bg-linear-to-r from-reactant to-product bg-clip-text text-transparent">down to the electron</span>

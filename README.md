@@ -6,7 +6,7 @@ It is a personal learning project: a static website with no accounts, no server 
 
 ## What it has
 
-All nine Class XI units are built: **69 lessons** and **9 toolboxes**.
+All nine Class XI units are built: **69 lessons** and **9 toolboxes**. Class XII has started: Unit 1 (Solutions), lessons 1.1–1.2.
 
 | Unit | Lessons |
 |---|---|
@@ -127,7 +127,7 @@ Serve it over HTTPS; the host handles that.
   - The IUPAC namer does not name nitrogen or sulfur compounds.
   - The Lewis and VSEPR tools work on one central atom, or simple chains, from a built-in list.
   - Several benches offer fixed lists rather than any compound.
-- **Class XI only.** Class XII is not started.
+- **Class XII in progress.** Unit 1 (Solutions) has lessons 1.1–1.2; the engine for the whole unit (concentration, Henry, Raoult, colligative properties, van 't Hoff factor) is built and checked against every NCERT worked example. Units 2–10 are not started.
 - **Accessibility is partly checked.** Keyboard focus is visible on all controls, and there's no sideways scroll on phones. A few deliberately dimmed items fall below WCAG contrast: "not lit" elements in the periodic-table views (2.1:1) and small labels on heat-map cells (3–3.7:1). Some interactions are drag-first, though they have keyboard equivalents. No screen-reader audit has been done.
 - **No offline mode, saved progress or accounts.** Lesson state resets on reload.
 
@@ -140,7 +140,7 @@ Serve it over HTTPS; the host handles that.
 | Medium | A screen-reader pass over the SVG scenes and the drag interactions | Only keyboard focus has been checked so far |
 | Medium | Save lesson progress in the browser | Long lessons restart on reload |
 | Medium | Wider SMILES support (aromatic atoms, stereo) and N/S naming | Units 8–9 benches would accept more molecules |
-| Low | Class XII units, starting with Solutions | The next part of the syllabus |
+| Medium | The rest of Class XII Unit 1 (lessons 1.3–1.7 and its toolbox), then Units 2–10 | The next part of the syllabus; the plan is in the local notes |
 | Low | Show modern data values beside NCERT's where they differ | Makes the textbook-versus-data-book gap visible |
 | Low | Use NCERT's six H₂/I₂/HI experiments (Table 6.2) in lesson 6.2 instead of illustrative mixtures | The lesson would match the book row for row |
 
