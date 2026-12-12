@@ -42,7 +42,12 @@ export interface AlkaneBp {
   mpC?: number;
 }
 
-/** Straight-chain alkanes, boiling points at 1 atm (°C). */
+/**
+ * Straight-chain alkanes, boiling and melting points at 1 atm (°C). These agree
+ * with NCERT XI Table 9.2 (given there in K) to within about 1 °C, except ethane's
+ * melting point: NCERT prints 101.0 K (−172 °C), but the measured value is 90.4 K
+ * (−182.8 °C), used here. Melting points only decide the state shown at 25 °C.
+ */
 export const ALKANE_BP: AlkaneBp[] = [
   { n: 1, name: "methane", bpC: -161.5, mpC: -182.5 },
   { n: 2, name: "ethane", bpC: -88.6, mpC: -182.8 },

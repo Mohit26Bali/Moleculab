@@ -33,7 +33,7 @@ export interface Round {
   explanation: { see: string; particles: string; symbols: string };
 }
 
-// FLAG: the hydrogen-bond strength range quoted in round 1 (10–40 kJ mol⁻¹). VERIFY against NCERT §4.10.
+// FLAG: the hydrogen-bond strength range quoted in round 1 (10–40 kJ mol⁻¹) is a data-book range; NCERT §4.10 gives no figure. VERIFY.
 export const ROUNDS: Round[] = [
   {
     id: "water",

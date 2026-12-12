@@ -10,7 +10,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "verify:data": "vitest run --config vitest.verify.config.ts",
-    "facts": "node scripts/collect-facts.mjs"
+    "facts": "node scripts/collect-facts.mjs",
+    "facts:check": "vitest run --config vitest.verify.config.ts scripts/check-facts.verify.ts"
   },
   "dependencies": {
     "motion": "^12.43.0",

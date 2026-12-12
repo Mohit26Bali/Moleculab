@@ -68,7 +68,7 @@ export const ROUNDS: Round[] = [
     explanation: {
       see: "A straight molecule; the C≡C bond is the shortest and strongest of the three C–C bonds.",
       particles: "Each carbon is sp hybridised (4.5): two sp orbitals at 180° make the σ bonds, and two unhybridised p orbitals on each carbon overlap sideways to make two π bonds, a cylinder of electron density round the axis.",
-      symbols: "C≡C: one σ + two π, 120 pm, 839 kJ mol⁻¹; C=C 134 pm, 614; C–C 154 pm, 348 (Unit 5).",
+      symbols: "C≡C: one σ + two π, 120 pm, 837 kJ mol⁻¹; C=C 133 pm, 611; C–C 154 pm, 347 (NCERT Tables 4.2 and 5.3).",
     },
   },
   {

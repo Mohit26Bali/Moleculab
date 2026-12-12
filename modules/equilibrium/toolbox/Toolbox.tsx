@@ -15,6 +15,7 @@ import { Field, Pills, Refusal, Tool, ToolboxPage, inputClass, num } from "@/com
 import { formatFormula } from "@/lib/formatFormula";
 import { sci } from "@/lib/formatScientific";
 import { WorkingLines } from "../../basic-concepts/concentration/Scenes";
+import { N2O4_KP_NOTE, NH3_KC_NOTE } from "../qk/lessonScript";
 
 const T = (props: { title: string; lesson: string; children: React.ReactNode }) => <Tool base="equilibrium" {...props} />;
 const sup = (n: number) => (n === 1 ? "" : String(n).replace(/[-\d]/g, (d) => "⁻⁰¹²³⁴⁵⁶⁷⁸⁹"["-0123456789".indexOf(d)]));
@@ -33,10 +34,10 @@ const NH3_REACTION: Reaction = {
   ],
 };
 
-const SYSTEMS: { id: string; reaction: Reaction; K: number; T: string; start: Conc }[] = [
+const SYSTEMS: { id: string; reaction: Reaction; K: number; T: string; start: Conc; note?: string }[] = [
   { id: "hi", reaction: HI_REACTION, K: HI_KC_731, T: "731 K", start: { H2: 0.5, I2: 0.5, HI: 0 } },
-  { id: "n2o4", reaction: N2O4_REACTION, K: kcN2O4(298), T: "298 K", start: { N2O4: 0.02, NO2: 0.01 } },
-  { id: "nh3", reaction: NH3_REACTION, K: 0.061, T: "500 K", start: { N2: 1, H2: 1, NH3: 1 } },
+  { id: "n2o4", reaction: N2O4_REACTION, K: kcN2O4(298), T: "298 K", start: { N2O4: 0.02, NO2: 0.01 }, note: N2O4_KP_NOTE },
+  { id: "nh3", reaction: NH3_REACTION, K: 0.061, T: "500 K", start: { N2: 1, H2: 1, NH3: 1 }, note: NH3_KC_NOTE },
 ];
 
 function QandK() {
@@ -74,6 +75,7 @@ function QandK() {
             { text: `Q = ${Number.isFinite(Q) ? g(Q) : "∞ (no reactants)"}; Kc = ${g(sys.K)} at ${sys.T}` },
             { text: dir === "equilibrium" ? "Q = K: already at equilibrium" : dir === "forward" ? "Q < K: moves forward (towards products)" : "Q > K: moves back (towards reactants)", strong: true },
             ...(eq ? [{ text: `at equilibrium: ${species.map((s) => `[${s.label}] = ${g(eq![s.id])}`).join(", ")}` }, { text: "solved exactly for the extent of reaction", muted: true }] : []),
+            ...(sys.note ? [{ text: sys.note, muted: true }] : []),
           ]}
         />
       )}

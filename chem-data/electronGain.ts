@@ -3,7 +3,7 @@
  * energy is released. (Electron affinity, used in other books, is the energy
  * released: the same numbers with the opposite sign.)
  *
- * - `ncert`: NCERT Class XI Table 3.7, printed values. VERIFY against the current edition.
+ * - `ncert`: NCERT Class XI Table 3.7, printed values (checked against the 2026-27 reprint).
  * - Other values: from measured electron affinities (Rienstra-Kiracofe et al., Chem.
  *   Rev. 2002, 102, 231; values rounded to the nearest kJ mol⁻¹). VERIFY.
  * - `positive: true` with no `value`: the anion isn't stable, so no measured number

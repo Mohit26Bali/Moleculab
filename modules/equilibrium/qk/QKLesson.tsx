@@ -13,7 +13,7 @@ import type { RoundPhase } from "@/components/lesson/types";
 import { WorkingLines } from "../../basic-concepts/concentration/Scenes";
 import { useRun } from "../../periodic/ionisation/Scenes";
 import { ConcChart } from "../dynamic/Scenes";
-import { AFTER, CHECK_QUESTIONS, COLD, HOT, JUMP, KPKC_ROWS, KPKC_T, LESSON_STEPS, N_TOTAL, OFF_RUN, ROOM, SQUEEZE_RUN, START } from "./lessonScript";
+import { AFTER, CHECK_QUESTIONS, COLD, HOT, JUMP, KPKC_ROWS, KPKC_T, LESSON_STEPS, N2O4_KP_NOTE, N_TOTAL, OFF_RUN, ROOM, SQUEEZE_RUN, START } from "./lessonScript";
 import { KpKcTable, QKGauge, SyringeGas } from "./Scenes";
 
 type Stage = "idle" | "running" | "done";
@@ -173,7 +173,7 @@ export function QKLesson() {
     seeSub = prog < 0.5 ? "In ice" : "In hot water";
     particles = <QKGauge Q={q(phaseT)} K={kcN2O4(Tnow)} decades={3} />;
     particlesSub = "K itself moves with T";
-    symbols = <WorkingLines lines={[{ text: `Kp: 273 K ${sig(kpN2O4(273), 2)} · 298 K ${sig(kpN2O4(298), 2)} · 333 K ${sig(kpN2O4(333), 2)} bar` }, ...(done ? [{ text: "endothermic forward ⇒ K rises with T", strong: true }] : [])]} />;
+    symbols = <WorkingLines lines={[{ text: `Kp: 273 K ${sig(kpN2O4(273), 2)} · 298 K ${sig(kpN2O4(298), 2)} · 333 K ${sig(kpN2O4(333), 2)} bar` }, ...(done ? [{ text: "endothermic forward ⇒ K rises with T", strong: true }, { text: N2O4_KP_NOTE, muted: true }] : [])]} />;
   } else if (step.kind === "explore") {
     const s = syringeEquilibrium(N_TOTAL, vol, temp);
     see = <SyringeGas no2={s.NO2} volumeMl={vol} T={temp} />;

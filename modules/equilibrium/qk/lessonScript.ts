@@ -23,12 +23,20 @@ export const HOT = syringeEquilibrium(N_TOTAL, 100, 333);
 export const OFF = { N2O4: START.N2O4 + START.NO2 / 4, NO2: START.NO2 / 2 };
 export const OFF_RUN = integrateRates(N2O4_REACTION, OFF, START.K * KR, KR, T_END, DT);
 
-/** Kc ↔ Kp for three Δn values at one temperature. FLAG: Kc for the ammonia synthesis at 500 K (illustrative, 0.061 is often quoted for 500 K; VERIFY). */
+/**
+ * Notes where NCERT (2026-27 reprint) disagrees with itself or with the data, shown under the table.
+ * NH₃: Exercise 6.21 gives Kc = 0.061 at 500 K; another exercise gives 1.7 × 10², and Table 6.5's
+ * Kp = 3.6 × 10⁻² converts to Kc ≈ 62. N₂O₄: Table 6.5 prints Kp = 0.98 at 298 K; ΔfH° and S° give ≈ 0.15.
+ */
+export const NH3_KC_NOTE = "Kc = 0.061 at 500 K is NCERT Exercise 6.21's value. NCERT isn't consistent here: another exercise gives 1.7 × 10², and Table 6.5's Kp = 3.6 × 10⁻² converts to Kc ≈ 62.";
+export const N2O4_KP_NOTE = "Worked out from ΔfH° and S° (NCERT Appendix VI). NCERT Table 6.5 prints Kp = 0.98 at 298 K, but the same data give about 0.15; at 400 K and 500 K they agree closely (NCERT 47.9 and 1700).";
+
+/** Kc ↔ Kp for three Δn values at one temperature. */
 export const KPKC_T = 500;
 export const KPKC_ROWS = [
   { label: "H₂ + I₂ ⇌ 2HI (Kc at 731 K; (RT)⁰ = 1 at any T)", dn: 0, kc: HI_KC_731 },
-  { label: "N₂O₄ ⇌ 2NO₂", dn: 1, kc: kcN2O4(KPKC_T) },
-  { label: "N₂ + 3H₂ ⇌ 2NH₃", dn: -2, kc: 0.061 },
+  { label: "N₂O₄ ⇌ 2NO₂", dn: 1, kc: kcN2O4(KPKC_T), note: N2O4_KP_NOTE },
+  { label: "N₂ + 3H₂ ⇌ 2NH₃", dn: -2, kc: 0.061, note: NH3_KC_NOTE },
 ].map((r) => ({ ...r, kp: kpFromKc(r.kc, r.dn, KPKC_T) }));
 
 const sig = (x: number, n = 3) => x.toPrecision(n);
@@ -122,7 +130,7 @@ export const ROUNDS: Round[] = [
     explanation: {
       see: `Ice: [NO₂] = ${sig(COLD.NO2)} (pale). Room: ${sig(START.NO2)}. Hot: ${sig(HOT.NO2)} mol L⁻¹ (dark brown).`,
       particles: "Splitting N₂O₄ breaks a bond: it absorbs energy. Heat drives it forward.",
-      symbols: `ΔH° = +${N2O4_DH.toFixed(1)} kJ mol⁻¹. Kp: ${sig(kpN2O4(273), 2)} (273 K) → ${sig(kpN2O4(298), 2)} (298 K) → ${sig(kpN2O4(333), 2)} bar (333 K). Only temperature changes K; endothermic reactions have K rising with T.`,
+      symbols: `ΔH° = +${N2O4_DH.toFixed(1)} kJ mol⁻¹. Kp: ${sig(kpN2O4(273), 2)} (273 K) → ${sig(kpN2O4(298), 2)} (298 K) → ${sig(kpN2O4(333), 2)} bar (333 K). Only temperature changes K; endothermic reactions have K rising with T. (NCERT Table 6.5 prints 0.98 at 298 K; ΔfH° and S° give the value here.)`,
     },
   },
 ];

@@ -133,7 +133,7 @@ export function RingCard({ ring, title, hetero, judge = true, size = 120 }: { ri
   );
 }
 
-/** Benzene's bonds: Kekulé's alternating 154 / 134 pm against the measured 139 pm all round. */
+/** Benzene's bonds: Kekulé's alternating 154 / 133 pm against the measured 139 pm all round. */
 export function BondLengths({ real }: { real: boolean }) {
   const C = { x: 100, y: 95 };
   const R = 52;
@@ -143,7 +143,7 @@ export function BondLengths({ real }: { real: boolean }) {
   };
   return (
     <figure className="flex flex-col items-center gap-1">
-      <svg viewBox="0 0 200 190" className="w-full max-w-[13rem]" role="img" aria-label={real ? "Benzene: all six C–C bonds 139 pm, π electrons delocalised" : "Kekulé structure: alternating 154 pm single and 134 pm double bonds"}>
+      <svg viewBox="0 0 200 190" className="w-full max-w-[13rem]" role="img" aria-label={real ? "Benzene: all six C–C bonds 139 pm, π electrons delocalised" : "Kekulé structure: alternating 154 pm single and 133 pm double bonds"}>
         {[0, 1, 2, 3, 4, 5].map((k) => {
           const a = v(k);
           const b = v((k + 1) % 6);
@@ -163,7 +163,7 @@ export function BondLengths({ real }: { real: boolean }) {
         })}
         {real && <circle cx={C.x} cy={C.y} r={R * 0.58} fill="none" stroke="#c4c4c8" strokeWidth={1.4} />}
       </svg>
-      <figcaption className="text-center text-[11px] text-foreground-muted">{real ? "measured: all 139 pm" : "Kekulé: 154 and 134 pm"}</figcaption>
+      <figcaption className="text-center text-[11px] text-foreground-muted">{real ? "measured: all 139 pm" : "Kekulé: 154 and 133 pm"}</figcaption>
     </figure>
   );
 }

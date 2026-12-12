@@ -8,9 +8,9 @@ export const KW_298 = 1.0e-14;
 /** FLAG: Kw at 310 K (body temperature) ≈ 2.4 × 10⁻¹⁴ (CRC-style value; VERIFY). Neutral water is then pH ≈ 6.8. */
 export const KW_310 = 2.4e-14;
 
-/** FLAG: NCERT quotes ethanoic acid's Ka as 1.8 × 10⁻⁵ (some tables give 1.74 × 10⁻⁵; VERIFY against NCERT Table 6.x). */
+/** Ethanoic acid's Ka as NCERT's worked examples use it (Table 6.6 prints 1.74 × 10⁻⁵). */
 export const KA_ETHANOIC = 1.8e-5;
-/** FLAG: ammonia's Kb = 1.8 × 10⁻⁵ (NCERT Table 6.x; VERIFY). */
+/** Ammonia's Kb, rounded as NCERT's worked examples use it (Table 6.7 prints 1.77 × 10⁻⁵). */
 export const KB_AMMONIA = 1.8e-5;
 
 export type SolutionKind = "strongAcid" | "strongBase" | "weakAcid" | "weakBase" | "weakAcidSalt" | "weakBaseSalt" | "neutralSalt";
@@ -79,10 +79,10 @@ export const UNIVERSAL_STOPS: { pH: number; rgb: [number, number, number]; name:
 ];
 
 /**
- * Weak acids at 298 K. FLAG: NCERT Table 6.7 lists HF 3.5 × 10⁻⁴, HNO₂ 4.5 × 10⁻⁴,
+ * Weak acids at 298 K: NCERT Table 6.6 (checked against the 2026-27 reprint): HF 3.5 × 10⁻⁴, HNO₂ 4.5 × 10⁻⁴,
  * HCOOH 1.8 × 10⁻⁴, C₆H₅COOH 6.5 × 10⁻⁵, CH₃COOH 1.74 × 10⁻⁵ (1.8 × 10⁻⁵ used
  * here, as in NCERT's worked examples), HOCl 3.0 × 10⁻⁸, HCN 4.9 × 10⁻¹⁰,
- * phenol 1.3 × 10⁻¹⁰. VERIFY.
+ * phenol 1.3 × 10⁻¹⁰.
  */
 export const WEAK_ACIDS: { id: string; formula: string; name: string; Ka: number }[] = [
   { id: "HF", formula: "HF", name: "hydrofluoric acid", Ka: 3.5e-4 },
@@ -96,9 +96,9 @@ export const WEAK_ACIDS: { id: string; formula: string; name: string; Ka: number
 ];
 
 /**
- * Weak bases at 298 K. FLAG: NCERT Table 6.8 lists dimethylamine 5.4 × 10⁻⁴,
+ * Weak bases at 298 K: NCERT Table 6.7 (checked against the 2026-27 reprint): dimethylamine 5.4 × 10⁻⁴,
  * triethylamine 6.45 × 10⁻⁵, ammonia 1.77 × 10⁻⁵ (1.8 × 10⁻⁵ used), pyridine
- * 1.77 × 10⁻⁹, aniline 4.27 × 10⁻¹⁰. VERIFY.
+ * 1.77 × 10⁻⁹, aniline 4.27 × 10⁻¹⁰.
  */
 export const WEAK_BASES: { id: string; formula: string; name: string; Kb: number }[] = [
   { id: "(CH3)2NH", formula: "(CH₃)₂NH", name: "dimethylamine", Kb: 5.4e-4 },
@@ -119,7 +119,7 @@ export const INDICATORS = {
 };
 export type IndicatorId = keyof typeof INDICATORS | "universal";
 
-/** FLAG: carbonic acid Ka1 = 4.3 × 10⁻⁷, Ka2 = 4.7 × 10⁻¹¹ at 298 K (NCERT Table 6.x; VERIFY). */
+/** FLAG: carbonic acid Ka1 = 4.3 × 10⁻⁷, Ka2 = 4.7 × 10⁻¹¹ at 298 K (data-book values; NCERT Class XI gives none). VERIFY. */
 export const KA_CARBONIC: [number, number] = [4.3e-7, 4.7e-11];
 
 const ka = (id: string) => WEAK_ACIDS.find((a) => a.id === id)!.Ka;

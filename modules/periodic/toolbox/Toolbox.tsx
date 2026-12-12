@@ -70,7 +70,7 @@ function PropertyLookup() {
                 ["van der Waals radius", VAN_DER_WAALS_RADIUS_PM[s] ? `${VAN_DER_WAALS_RADIUS_PM[s]} pm` : none],
                 ["Ionic radius", ions.length ? ions.map((i) => `${formatFormula(i.id.replace(/(\d*)([+-])$/, "^$1$2"))} ${i.pm} pm`).join(", ") : none],
                 ["First ionisation", ie ? `${ie.ev.toFixed(3)} eV = ${evToKJ(ie.ev).toFixed(0)} kJ mol⁻¹ (NIST, ${ie.ref})` : none],
-                ["Electron gain ΔegH", eg ? (eg.value !== undefined ? `${eg.value} kJ mol⁻¹ (${eg.source === "ncert" ? "NCERT" : eg.source})` : `positive (${eg.source}): the anion is unstable`) : none],
+                ["Electron gain ΔegH", eg ? (eg.value !== undefined ? `${eg.value} kJ mol⁻¹ (${eg.source === "ncert" ? "NCERT Table 3.7" : eg.source === "estimate" ? "NCERT Table 3.7; an estimate, as no stable anion exists to measure" : "measured"})` : `positive (${eg.source}): the anion is unstable`) : none],
                 ["Electronegativity", PAULING[s] !== undefined ? `${PAULING[s]} (Pauling, revised)${NCERT_PAULING[s] !== undefined ? `; NCERT prints ${NCERT_PAULING[s]}` : ""}` : "none (no compounds to measure)"],
                 ["Other scales", [mulliken, allred].filter(Boolean).join("; ") || none],
                 ["Z_eff (Clementi)", CLEMENTI_ZEFF[s] ? `${CLEMENTI_ZEFF[s].zeff} for ${CLEMENTI_ZEFF[s].orbital} (Hartree–Fock, calculated)` : none],

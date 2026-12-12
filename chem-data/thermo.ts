@@ -3,8 +3,9 @@
  *
  * Sources, in order: NCERT XI Ch. 5 (Table 5.2 and the worked examples), then
  * the NBS Tables of Chemical Thermodynamic Properties (1982) as reprinted in the
- * CRC Handbook. FLAG: VERIFY every value against NCERT first; the list of values
- * to check is in docs/modules/05-thermodynamics.md.
+ * CRC Handbook. Every species that NCERT lists (Table 5.2, Appendix VI) was checked
+ * against the 2026-27 reprint and follows it. FLAG: Ba(OH)₂·8H₂O is from NBS tables
+ * only (NCERT doesn't list it). VERIFY.
  */
 
 export type Phase = "s" | "l" | "g" | "aq";
@@ -31,7 +32,7 @@ export const SPECIES: readonly Species[] = [
   sp("Al(s)", 0, 28.3),
   sp("Mg(s)", 0, 32.7),
   sp("Zn(s)", 0, 41.6),
-  sp("Ca(s)", 0, 41.6),
+  sp("Ca(s)", 0, 41.4),
   sp("Na(s)", 0, 51.2),
   sp("Cl2(g)", 0, 223.1),
   sp("S(rhombic)", 0, 31.8),
@@ -46,7 +47,7 @@ export const SPECIES: readonly Species[] = [
   sp("C2H2(g)", 226.7, 200.9),
   sp("C2H5OH(l)", -277.7, 160.7),
   sp("C6H6(l)", 49.0, 173.3),
-  sp("C6H12O6(s)", -1273.3, 212.1),
+  sp("C6H12O6(s)", -1268, 212.1), // NCERT Appendix VI (consistent with its ΔcH° −2808)
   sp("NH3(g)", -46.1, 192.4),
   sp("NO(g)", 90.3, 210.8),
   sp("NO2(g)", 33.2, 240.1),
@@ -85,8 +86,8 @@ export const C_WATER = 4.18;
 
 /**
  * Enthalpies of neutralisation per mole of water formed, kJ mol⁻¹.
- * FLAG: strong acid + strong base −57.1 (NCERT); ethanoic acid + NaOH −55.8
- * (a common data-book value; sources give −55 to −56.1). VERIFY.
+ * FLAG: data-book values (NCERT Class XI gives none): strong acid + strong base
+ * −57.1; ethanoic acid + NaOH −55.8 (sources give −55 to −56.1). VERIFY.
  */
 export const NEUTRALISATION_KJ: Readonly<Record<string, { dH: number; weak: boolean }>> = {
   HCl: { dH: -57.1, weak: false },
@@ -111,8 +112,10 @@ export const SOLUTION_KJ: Readonly<Record<string, number>> = {
 };
 
 /**
- * Standard enthalpies of combustion, kJ mol⁻¹. FLAG: H₂ −285.8 and CH₄ −890.3
- * as NCERT; C₂H₅OH −1367 and glucose −2808 data-book values. VERIFY.
+ * Standard enthalpies of combustion, kJ mol⁻¹: NCERT XI (H₂ −285.8 and CH₄ −890.3
+ * from the Ch. 5 text; glucose −2808 from Appendix VI). Ethanol is −1367: NCERT
+ * Appendix VI rounds the measured −1366.8 to −1368, which would put the Hess cycle
+ * for ethanol's ΔfH° (−277.7, also NCERT's) 1.3 kJ out.
  */
 export const COMBUSTION_KJ: Readonly<Record<string, number>> = {
   H2: -285.8,

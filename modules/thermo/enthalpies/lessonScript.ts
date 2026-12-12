@@ -100,7 +100,7 @@ export const ROUNDS: Round[] = [
     explanation: {
       see: `In: ${CH4_BONDS.estimate.broken} kJ to break. Out: ${CH4_BONDS.estimate.made} kJ from making. ΔH ≈ ${kj(CH4_BONDS.estimate.dH)}; from ΔfH: ${kj(CH4_BONDS.real)}.`,
       particles: "Every reaction pulls bonds apart (energy in) and forms new ones (energy out). Exothermic means the new bonds are stronger overall.",
-      symbols: "ΔrH ≈ Σ(bonds broken) − Σ(bonds made), all in the gas phase. Mean bond enthalpies are averages over many molecules, so the answer is an estimate (here CO₂'s own C=O, 799, is used: the carbonyl average of 745 would give a poor answer).",
+      symbols: "ΔrH ≈ Σ(bonds broken) − Σ(bonds made), all in the gas phase. Mean bond enthalpies are averages over many molecules, so the answer is an estimate (here CO₂'s own C=O, 799, is used: the carbonyl average of 741 would give a poor answer).",
     },
   },
   {
@@ -179,15 +179,15 @@ export const CHECK_QUESTIONS: CheckQuestion[] = [
   {
     id: "hcl",
     format: "Numerical",
-    prompt: ["Bond enthalpies: H–H 436, Cl–Cl 242, H–Cl 431 kJ mol⁻¹. ΔH for H₂ + Cl₂ → 2HCl is about:"],
+    prompt: ["Bond enthalpies: H–H 436, Cl–Cl 243, H–Cl 431 kJ mol⁻¹. ΔH for H₂ + Cl₂ → 2HCl is about:"],
     options: [
-      { id: "a", label: "−184 kJ" },
-      { id: "b", label: "+184 kJ" },
-      { id: "c", label: "−247 kJ" },
-      { id: "d", label: "+247 kJ" },
+      { id: "a", label: "−183 kJ" },
+      { id: "b", label: "+183 kJ" },
+      { id: "c", label: "−248 kJ" },
+      { id: "d", label: "+248 kJ" },
     ],
     correct: "a",
-    explanation: "(436 + 242) − 2 × 431 = 678 − 862 = −184 kJ.",
+    explanation: "(436 + 243) − 2 × 431 = 679 − 862 = −183 kJ.",
   },
   {
     id: "sub",

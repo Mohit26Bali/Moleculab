@@ -78,31 +78,43 @@ export function QKGauge({ Q, K, decades = 2, labels }: { Q: number; K: number; d
   );
 }
 
-/** Kc and Kp side by side for reactions with different Δn. */
-export function KpKcTable({ rows, T }: { rows: { label: string; dn: number; kc: number; kp: number }[]; T: number }) {
+/** Kc and Kp side by side for reactions with different Δn; a row with a `note` gets a marker and its note under the table. */
+export function KpKcTable({ rows, T }: { rows: { label: string; dn: number; kc: number; kp: number; note?: string }[]; T: number }) {
   const fmt = (v: number) => (v >= 1000 || v < 0.01 ? v.toExponential(2) : v.toPrecision(3));
+  const notes = rows.filter((r) => r.note);
+  const mark = (label: string) => "*".repeat(notes.findIndex((r) => r.label === label) + 1);
   return (
-    <table className="w-full text-xs">
-      <thead>
-        <tr className="text-left text-foreground-muted">
-          <th className="py-1 pr-2">reaction</th>
-          <th className="pr-2">Δn</th>
-          <th className="pr-2">Kc</th>
-          <th className="pr-2">(RT)^Δn at {T} K</th>
-          <th>Kp</th>
-        </tr>
-      </thead>
-      <tbody className="font-mono">
-        {rows.map((r) => (
-          <tr key={r.label} className="border-t border-panel-border">
-            <td className="py-0.5 pr-2 font-sans">{r.label}</td>
-            <td className="pr-2">{r.dn > 0 ? `+${r.dn}` : r.dn < 0 ? `−${-r.dn}` : 0}</td>
-            <td className="pr-2">{fmt(r.kc)}</td>
-            <td className="pr-2">{fmt(r.kp / r.kc)}</td>
-            <td className={r.dn === 0 ? "text-amber-300" : ""}>{fmt(r.kp)}</td>
+    <div className="w-full space-y-1.5">
+      <table className="w-full text-xs">
+        <thead>
+          <tr className="text-left text-foreground-muted">
+            <th className="py-1 pr-2">reaction</th>
+            <th className="pr-2">Δn</th>
+            <th className="pr-2">Kc</th>
+            <th className="pr-2">(RT)^Δn at {T} K</th>
+            <th>Kp</th>
           </tr>
-        ))}
-      </tbody>
-    </table>
+        </thead>
+        <tbody className="font-mono">
+          {rows.map((r) => (
+            <tr key={r.label} className="border-t border-panel-border">
+              <td className="py-0.5 pr-2 font-sans">
+                {r.label}
+                {r.note && <span className="text-amber-300">{mark(r.label)}</span>}
+              </td>
+              <td className="pr-2">{r.dn > 0 ? `+${r.dn}` : r.dn < 0 ? `−${-r.dn}` : 0}</td>
+              <td className="pr-2">{fmt(r.kc)}</td>
+              <td className="pr-2">{fmt(r.kp / r.kc)}</td>
+              <td className={r.dn === 0 ? "text-amber-300" : ""}>{fmt(r.kp)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      {notes.map((r) => (
+        <p key={r.label} className="text-[11px] leading-snug text-foreground-muted">
+          <span className="text-amber-300">{mark(r.label)}</span> {r.note}
+        </p>
+      ))}
+    </div>
   );
 }

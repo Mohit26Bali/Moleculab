@@ -2,7 +2,8 @@
  * Electronegativity on Pauling's scale (dimensionless).
  *
  * - NCERT_PAULING: the values NCERT Class XI prints (Table 3.8 and the text):
- *   Pauling's original one-decimal values. VERIFY against the current edition.
+ *   Pauling's original one-decimal values. Tables 3.8(a) and (b) checked against
+ *   the 2026-27 reprint; H 2.1 is not in either table. VERIFY H.
  * - PAULING: the revised Pauling values (Allred, J. Inorg. Nucl. Chem. 1961, 17,
  *   215), the table most books and PubChem use, for full coverage of Z = 1–36 and
  *   the down-group members. Cross-checked against PubChem by scripts/verify-periodic-data.

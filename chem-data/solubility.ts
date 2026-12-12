@@ -1,9 +1,9 @@
 /**
  * Solubility products at 298 K for lesson 6.10.
- * FLAG: values follow NCERT Table 6.9 where listed (AgCl 1.8 × 10⁻¹⁰,
+ * Values are NCERT Table 6.9's (checked against the 2026-27 reprint): AgCl 1.8 × 10⁻¹⁰,
  * AgBr 5.0 × 10⁻¹³, AgI 8.3 × 10⁻¹⁷, Ag₂CrO₄ 1.1 × 10⁻¹², BaSO₄ 1.1 × 10⁻¹⁰,
- * PbI₂ 7.1 × 10⁻⁹, CaF₂ 5.3 × 10⁻⁹, Mg(OH)₂ 1.8 × 10⁻¹¹, CaCO₃ 2.8 × 10⁻⁹);
- * VERIFY each against the current NCERT table.
+ * PbI₂ 7.1 × 10⁻⁹, CaF₂ 5.3 × 10⁻⁹, Mg(OH)₂ 1.8 × 10⁻¹¹, CaCO₃ 2.8 × 10⁻⁹. Modern
+ * data differ for CaF₂ (≈ 3.5 × 10⁻¹¹) and Mg(OH)₂ (≈ 5.6 × 10⁻¹²); NCERT's are kept.
  */
 
 export interface SparinglySoluble {

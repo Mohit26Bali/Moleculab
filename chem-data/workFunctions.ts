@@ -1,6 +1,7 @@
 /**
  * Work functions of metals for the photoelectric lab, eV.
- * FLAG (verify against NCERT's table): Li 2.42, Na 2.3, K 2.25, Mg 3.7, Cu 4.8, Ag 4.3.
+ * NCERT XI Table 2.2 (checked against the 2026-27 reprint): Li 2.42, Na 2.3, K 2.25,
+ * Mg 3.7, Cu 4.8, Ag 4.3.
  */
 export interface Metal {
   symbol: string;

@@ -53,11 +53,11 @@ export const ROUNDS: Round[] = [
   {
     id: "bonds",
     title: "Single, double, or neither?",
-    question: "In Kekulé's structure, single (154 pm) and double (134 pm) bonds alternate. X-ray diffraction measures benzene's six C–C bonds. What does it find?",
+    question: "In Kekulé's structure, single (154 pm) and double (133 pm) bonds alternate. X-ray diffraction measures benzene's six C–C bonds. What does it find?",
     options: [
       { id: "equal", label: "All six are 139 pm: neither single nor double" },
-      { id: "alternate", label: "Alternately 154 and 134 pm" },
-      { id: "flip", label: "They flip between 154 and 134 pm many times a second" },
+      { id: "alternate", label: "Alternately 154 and 133 pm" },
+      { id: "flip", label: "They flip between 154 and 133 pm many times a second" },
     ],
     correct: "equal",
     actLabel: "Measure the bonds",
@@ -128,9 +128,9 @@ export const CHECK_QUESTIONS: CheckQuestion[] = [
     format: "MCQ",
     prompt: ["The C–C bond length in benzene is:"],
     options: [
-      { id: "a", label: "139 pm, between a single (154) and a double (134) bond" },
+      { id: "a", label: "139 pm, between a single (154) and a double (133) bond" },
       { id: "b", label: "154 pm" },
-      { id: "c", label: "134 pm" },
+      { id: "c", label: "133 pm" },
       { id: "d", label: "120 pm" },
     ],
     correct: "a",

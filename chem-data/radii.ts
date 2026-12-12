@@ -8,7 +8,8 @@
  * - NCERT_ATOMIC: NCERT's printed "atomic radius" (Class XI Table 3.6; Ga from the
  *   p-block chapter; Zr and Hf from Class XII's d-block chapter). NCERT uses the
  *   metallic radius for metals and the covalent radius for non-metals, and says so;
- *   `kind` records which. VERIFY against the current edition.
+ *   `kind` records which. Table 3.6's values checked against the 2026-27 reprint;
+ *   VERIFY Ga, Zr and Hf (not in Table 3.6).
  * - VAN_DER_WAALS: half the closest distance between atoms that touch but don't bond.
  *   Source: Bondi, J. Phys. Chem. 1964, 68, 441; Mantina et al., J. Phys. Chem. A
  *   2009, 113, 5806 for the main-group elements Bondi lacks (Be, Ca, Sr, Ba, Rb, Cs,

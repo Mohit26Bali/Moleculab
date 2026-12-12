@@ -76,9 +76,10 @@ export function combustionEquation(n: number): { alkane: number; o2: number; co2
 
 /**
  * Standard enthalpies of combustion of the straight-chain alkanes, kJ mol⁻¹.
- * FLAG: CRC / NCERT Table 5.x values, rounded.
+ * C1–C5 and C8 are NCERT XI Appendix VI (pentane as the gas, as NCERT lists it;
+ * the liquid is −3509). FLAG: hexane and heptane (liquids) are CRC values. VERIFY.
  */
-export const COMBUSTION_KJ: Record<number, number> = { 1: -890, 2: -1560, 3: -2220, 4: -2878, 5: -3509, 6: -4163, 7: -4817, 8: -5470 };
+export const COMBUSTION_KJ: Record<number, number> = { 1: -890, 2: -1560, 3: -2220, 4: -2878, 5: -3537, 6: -4163, 7: -4817, 8: -5471 };
 
 /** Ways one alkane CₙH₂ₙ₊₂ can crack into a smaller alkane and an alkene (at least C₂ for the alkene). */
 export function crackings(n: number): { alkane: number; alkene: number }[] {

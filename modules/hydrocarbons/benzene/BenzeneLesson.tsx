@@ -138,7 +138,7 @@ export function BenzeneLesson() {
     seeSub = "Predicted against measured";
     particles = <p className="text-sm">{done ? "Six p orbitals, one on each sp² carbon, overlap all round the ring: one continuous π cloud above and one below the plane." : "Each carbon is sp² (4.5): three σ bonds at 120°, one p orbital left over."}</p>;
     particlesTitle = "The π cloud";
-    symbols = <WorkingLines lines={[{ text: "C–C 154 pm;  C=C 134 pm" }, ...(prog > 0.4 ? [{ text: "benzene: all six 139 pm", strong: true }] : []), ...(done ? [{ text: "Kekulé I ↔ Kekulé II: one hybrid, not a flip" }] : [])]} />;
+    symbols = <WorkingLines lines={[{ text: "C–C 154 pm;  C=C 133 pm" }, ...(prog > 0.4 ? [{ text: "benzene: all six 139 pm", strong: true }] : []), ...(done ? [{ text: "Kekulé I ↔ Kekulé II: one hybrid, not a flip" }] : [])]} />;
   } else if (round?.id === "substitution") {
     see = (
       <div className="flex w-full flex-wrap items-center justify-center gap-3">

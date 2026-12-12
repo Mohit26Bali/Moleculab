@@ -1,7 +1,7 @@
 /**
  * Standard electrode potentials at 298 K (reduction, volts), for Unit 7.
- * FLAG: values follow NCERT's table (Class XI Table 7.1 / Class XII Table 2.1)
- * where listed, else CRC Handbook; VERIFY each.
+ * Values are NCERT XI Table 7.1's (all 14 metals checked against the 2026-27
+ * reprint).
  */
 
 export interface MetalCouple {

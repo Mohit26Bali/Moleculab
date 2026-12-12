@@ -2,8 +2,8 @@ import type { Reaction } from "@/chem-engine/equilibrium/reaction";
 
 /**
  * Gas-phase equilibria for Unit 6.
- * FLAG: Kc for H₂ + I₂ ⇌ 2HI at 731 K is taken as 46.4 (the value NCERT's
- * worked data imply; VERIFY against NCERT Table 6.x and its starting mixtures).
+ * Kc for H₂ + I₂ ⇌ 2HI at 731 K is 46.4: NCERT Table 6.2's experiments give
+ * 46.4–47.6 (checked against the 2026-27 reprint).
  */
 export const HI_REACTION: Reaction = {
   id: "hi",
